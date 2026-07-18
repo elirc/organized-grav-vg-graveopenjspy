@@ -1,0 +1,48 @@
+# General
+*.swp
+*.swo
+*.log
+*~
+.DS_Store
+.idea
+*.code-workspace
+go.work.sum
+
+# docs
+docs/modelsvalidator/modelsvalidator
+dev-commands/export.json
+
+# Deployment
+/docker/docker-compose.yml
+/docker/docker-stack.yml
+/docker/secrets/auth_*_key
+docker/secrets/*.env
+.docker/
+
+# Integration testing
+/integration/results
+/integration/cypress/downloads
+/integration/cypress/screenshots
+/integration/cypress/videos
+/integration/node_modules
+
+# Old OS3 files and folders
+.coverage
+.mypy_cache
+Compodoc
+__pycache__
+bower_components
+client
+make
+openslides_*
+openslides
+personal_data
+tests
+.launch/
+.venv/
+.virtualenv/
+.vscode/
+client/package-lock.json
+server/
+# OS3+-Submodules
+/autoupdate/

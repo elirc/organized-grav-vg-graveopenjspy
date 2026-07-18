@@ -1,0 +1,31 @@
+---
+name: Create PRs on each update
+on:
+  push:
+    branches:
+      - main
+      - staging**
+
+jobs:
+  create-pull-requests:
+    name: Create PR for dependant services
+    if: github.repository_owner == 'OpenSlides'
+    uses: ./.github/workflows/create-pr.yml
+    with:
+      repository: ${{ matrix.repository }}
+      commit: ${{ github.sha }}
+      assignee: ${{ matrix.assignee }}
+      setup-action: ${{ matrix.setup-action }}
+    secrets: inherit
+    strategy:
+      matrix:
+        include:
+          - repository: openslides-go
+            assignee: ostcar
+            setup-action: setup-autoupdate-pr
+          - repository: openslides-backend
+            assignee: luisa-beerboom
+          - repository: openslides-client
+            assignee: bastianjoel, Elblinator
+          - repository: openslides-search-service
+            assignee: bastianjoel, Elblinator

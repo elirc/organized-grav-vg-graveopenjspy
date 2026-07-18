@@ -1,0 +1,6592 @@
+# 
+# Translators:
+# Katharina <karmitt2@web.de>, 2021
+# Emanuel Schütze <emanuel.schuetze@intevation.de>, 2022
+# Wiebke Spekker <wiebkespekker@gmx.de>, 2022
+# Birte Spekker <birte.spekker@intevation.de>, 2025
+# Javier Borrego, 2025
+# 
+msgid ""
+msgstr ""
+"Last-Translator: Javier Borrego, 2025\n"
+"Language-Team: Spanish (https://app.transifex.com/openslides/teams/14270/es/)\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+"mime-version: 1.0\n"
+
+msgid "\"0\" means an unlimited number of active accounts"
+msgstr "\"0\" significa un número ilimitado de cuentas activas"
+
+msgid "\"0\" means an unlimited number of active meetings"
+msgstr "\"0\" significa un número ilimitado de reuniones activas"
+
+msgid "%num% emails were send sucessfully."
+msgstr "%num% correos electrónicos se han enviado con éxito. "
+
+msgid ""
+"%num% participants could not be locked out because they have administrative "
+"permissions."
+msgstr ""
+"%num% participantes no pudieron ser bloqueados porque tienen permisos de "
+"administrador."
+
+msgid "-Ä"
+msgstr "-Ä"
+
+msgid "100% base"
+msgstr "Base 100%"
+
+msgid "<unknown motion>"
+msgstr "<moción desconocida>"
+
+msgid "<unknown>"
+msgstr "<desconocido>"
+
+msgid "A client error occurred. Please contact your system administrator."
+msgstr ""
+"Se ha producido un error del cliente. Por favor, póngase en contacto con su "
+"administrador del sistema."
+
+msgid "A conference is already running in your OpenSlides session."
+msgstr "Una conferencia ya está en ejecución en su sesión de OpenSlides."
+
+msgid "A name is required"
+msgstr "Se requiere un nombre"
+
+msgid "A new update is available!"
+msgstr "¡Ya está disponible una nueva actualización! "
+
+msgid "A password is required"
+msgstr "Se requiere una contraseña"
+
+msgid "A server error occured. Please contact your system administrator."
+msgstr ""
+"Se ha producido un error en el servidor. Por favor, póngase en contacto con "
+"su administrador del sistema."
+
+msgid "A time is required and must be in min:secs format."
+msgstr "Se necesita una cantidad de tiempo en formato min:seg."
+
+msgid "A title is required"
+msgstr "Se requiere un título"
+
+msgid "A topic needs a title"
+msgstr "El tema necesita un nombre."
+
+msgid ""
+"A user with the username '%username%' and the first name '%first_name%' was "
+"created."
+msgstr ""
+"El/La usuario/a '%username%' llamado/a '%first_name%' ha sido creado/a."
+
+msgid "About me"
+msgstr "Acerca de mí"
+
+msgid "Abstain"
+msgstr "Abstenerse"
+
+msgid "Accent color"
+msgstr "Color de resaltado"
+
+msgid "Accept"
+msgstr "Aceptar"
+
+msgid "Access data (PDF)"
+msgstr "Datos de acceso (PDF)"
+
+msgid ""
+"Access only possible for participants of this meeting. All other accounts "
+"(including organization and committee admins) may not open the closed "
+"meeting. It is locked from the inside."
+msgstr ""
+"El acceso solo es posible para los participantes de esta reunión. El resto "
+"cuentas (incluidos los administradores del comité y la organización) no "
+"podrán acceder al meeting. Está cerrado desde dentro. "
+
+msgid "Access-data"
+msgstr "Datos de acceso"
+
+msgid "Account"
+msgstr "Cuenta"
+
+msgid "Account admin"
+msgstr "Cuenta de administrador"
+
+msgid "Account created"
+msgstr "Cuenta creada"
+
+msgid "Account successfully added."
+msgstr "Cuenta añadida con éxito."
+
+msgid "Accounts"
+msgstr "Cuentas"
+
+msgid "Accounts created"
+msgstr "Cuentas creadas"
+
+msgid "Accounts updated"
+msgstr "Cuentas actualizadas"
+
+msgid "Accounts with errors"
+msgstr "Cuentas con errores"
+
+msgid "Accounts with warnings: affected cells will be skipped"
+msgstr "Cuentas con advertencias: Las celdas afectadas serán omitidas"
+
+msgid "Action not possible. You have to be part of the meeting."
+msgstr "Acción restringida, debes ser parte de la reunión."
+
+msgid "Activate"
+msgstr "Activar"
+
+msgid "Activate amendments"
+msgstr "Activar las modificaciones"
+
+msgid "Activate backtracking"
+msgstr "Activar registro de acciones"
+
+msgid "Activate closed meeting"
+msgstr "Activar reunión privada"
+
+msgid "Activate design"
+msgstr "Activar diseño"
+
+msgid "Activate public access"
+msgstr "Activar acceso público"
+
+msgid "Activate submitter extension field in motion create form"
+msgstr "Activar la extensión del remitente en el formulario de crear moción"
+
+msgid "Activate the selection field 'motion editor'"
+msgstr "Activar el campo \"Editar moción\""
+
+msgid "Activate the selection field 'spokesperson'"
+msgstr "Activar el campo \"Portavoz\""
+
+msgid "Activate vote delegations"
+msgstr "Activar las delegaciones de voto"
+
+msgid "Activate vote weight"
+msgstr "Activar el peso de la votación "
+
+msgid ""
+"Activates the automatic logging of the date and time when this state was "
+"first reached. A set time stamp cannot be removed."
+msgstr ""
+"Activa el registro automático de fecha y hora cuando se alcanza este estado "
+"por primera vez. Una vez establecido no se podrá eliminar."
+
+msgid ""
+"Activates the automatic setting of a number for motions that reach this "
+"state. The scheme for numbering can be customized under > [Settings] > "
+"[Motions]."
+msgstr ""
+"Activa la asignacion automática del número de mociones que alcanzaron este "
+"estado. La estructura de numeración puede ser personalizada en > [Opciones] "
+"> [Mociones]."
+
+msgid ""
+"Activates the extension field for the selected state, which can be filled with free text as desired.\n"
+"\n"
+"Example: When activated, the state \"in progress\" can be expanded to e.g. \"in progress by the motion committee\"."
+msgstr ""
+"Activa el campo de extensión para el estado seleccionado, que puede ser rellenado con el texto deseado.\n"
+"\n"
+"Ejemplo: Cuando se activa, el estado \"en curso\" puede ser expandido a, por ejemplo, \"en curso por el comité de moción\"."
+
+msgid ""
+"Activates the extension field of the recommendation in this state, which can"
+" be filled with free text or extended with references to other motions or "
+"committees as desired."
+msgstr ""
+"Activa el campo de extensión de la recomendación en este estado. Este puede "
+"ser rellenado libremente o extendido con referencias a otras mociones o "
+"comités, según se prefiera."
+
+msgid "Active"
+msgstr "Activo"
+
+msgid "Active accounts"
+msgstr "Cuentas activas"
+
+msgid "Active filters"
+msgstr "Filtros activos"
+
+msgid "Active meetings"
+msgstr "Reuniones activas"
+
+msgid "Add"
+msgstr "Añadir"
+
+msgid "Add answer"
+msgstr "Añadir respuesta"
+
+msgid "Add me"
+msgstr "Añadirme"
+
+msgid "Add message"
+msgstr "Añadir mensaje"
+
+msgid "Add new custom translation"
+msgstr "Añadir una nueva traducción personalizada"
+
+msgid "Add new entry"
+msgstr "Añadir nueva entrada"
+
+msgid "Add option"
+msgstr "Añadir opción"
+
+msgid "Add timer"
+msgstr "Añadir temporizador"
+
+msgid "Add to agenda"
+msgstr "Añadir a la agenda"
+
+msgid "Add to meetings"
+msgstr "Añadir a las reuniones"
+
+msgid "Add to queue"
+msgstr "Añadir a la cola"
+
+msgid "Add up"
+msgstr "Añadir"
+
+msgid "Add yourself to the current list of speakers to join the conference"
+msgstr ""
+"Añádase a la lista actual de oradores para participar en la conferencia"
+
+msgid "Add/remove groups ..."
+msgstr "Añadir/ elimiar grupos ..."
+
+msgid "Add/remove structure levels ..."
+msgstr "Añadir/Eliminar niveles de estructura ..."
+
+msgid "Add/subtract"
+msgstr "Agregar / Quitar"
+
+msgid ""
+"Additional columns after the required ones may be present and will not "
+"affect the import."
+msgstr ""
+"Columnas adicionales después de las requeridas pueden estar presentes y no "
+"afectarán a la importación."
+
+msgid "Administration roles"
+msgstr "Roles de administración"
+
+msgid "Administration roles (at organization level)"
+msgstr "Roles de administración (a nivel de la organización)"
+
+msgid "Administrators"
+msgstr "Administradores"
+
+msgid "After verifying the preview click on \"import\" please (see top right)."
+msgstr ""
+"Después de verificar la vista previa haga clic en \"importar\" por favor "
+"(ver arriba a la derecha)."
+
+msgid ""
+"Afterwards you may be unable to regain your status in this meeting on your "
+"own. Are you sure you want to do this?"
+msgstr ""
+"Tras esto no podrá recuperar su rango en esta reunión por si mismo. ¿Está "
+"seguro de que quiere realizar esta acción?"
+
+msgid "Agenda"
+msgstr "Agenda"
+
+msgid "Agenda export"
+msgstr "Exportar agenda"
+
+msgid "Agenda items are in process. Please wait ..."
+msgstr "Los puntos del orden del día están en proceso. Por favor, espere..."
+
+msgid "Agenda visibility"
+msgstr "Visibilidad de la agenda"
+
+msgid "Align"
+msgstr "Alinear"
+
+msgid "All"
+msgstr "Todo"
+
+msgid "All casted ballots"
+msgstr "Todas papeletas entregadas"
+
+msgid "All changes of this settings group will be lost!"
+msgstr "¡Todos los cambios en este grupo de opciones se perderán!"
+
+msgid "All entitled users"
+msgstr "Todos/as los/as usuarios/as con derecho"
+
+msgid "All lists of speakers will be cleared."
+msgstr "Todas las listas de oradores serán borradas."
+
+msgid "All meetings"
+msgstr "Todas las reuniones"
+
+msgid "All other fields are optional and may be empty."
+msgstr "Los demás campos son opcionales y pueden estar vacíos."
+
+msgid "All structure levels"
+msgstr "Todos los niveles de estructura"
+
+msgid "All topics will be deleted and won't be accessible afterwards."
+msgstr "Todos los temas serán eliminados y no serán accesibles después."
+
+msgid "All valid ballots"
+msgstr "Todas las papeletas válidas"
+
+msgid "All votes will be lost."
+msgstr "Todos los votos se perderán. "
+
+msgid "Allow amendments of amendments"
+msgstr "Permitir las enmiendas de las enmiendas"
+
+msgid "Allow backtracking of forwarded motions"
+msgstr "Permitir el registro de mociones enviadas"
+
+msgid "Allow blank in number"
+msgstr "Permitir espacio en blanco en el número"
+
+msgid "Allow create poll"
+msgstr "Permitir crear una encuesta"
+
+msgid "Allow forwarding of amendments"
+msgstr "Permitir el envío de enmiendas"
+
+msgid "Allow forwarding of motions"
+msgstr "Permitir el reenvío de mociones"
+
+msgid "Allow one participant multiple times on the same list"
+msgstr "Permitir que un participante aparezca varias veces en la misma lista"
+
+msgid ""
+"Allow only current speakers and list of speakers managers to enter the live "
+"conference"
+msgstr ""
+"Permitir que sólo los oradores actuales y los gestores de la lista de "
+"oradores entren en la conferencia en directo"
+
+msgid "Allow submitter edit"
+msgstr "Permitir la edición del remitente"
+
+msgid "Allow support"
+msgstr "Permitir el apoyo"
+
+msgid "Allow to accumulate several votes on one candidate (\"comulative voting\")"
+msgstr ""
+"Permitir acumular varios votos a un mismo candidato (\"voto acumulativo\")"
+
+msgid "Allow users to set themselves as present"
+msgstr "Permitir a los/as usuarios/as establecerse como presentes"
+
+msgid "Allow verbose error messages for reset password process"
+msgstr ""
+"Permitir mensajes de error detallados para el proceso de restablecimiento de"
+" contraseña"
+
+msgid "Allowed access groups for this directory"
+msgstr "Grupos de acceso permitidos para este directorio"
+
+msgid "Allows single votes projection during voting process"
+msgstr ""
+"Permitir la proyección de votos individuales durante el proceso de votación"
+
+msgid "Always"
+msgstr "Siempre"
+
+msgid "Amendment"
+msgstr "Modificacion"
+
+msgid "Amendment list (PDF)"
+msgstr "Lista de modificaciones (PDF)"
+
+msgid "Amendment text"
+msgstr "Texto de la modificación"
+
+msgid "Amendment to"
+msgstr "Enmienda a"
+
+msgid "Amendments"
+msgstr "Modificaciones"
+
+msgid "Amendments can change multiple paragraphs"
+msgstr "Las enmiendas pueden cambiar varios párrafos"
+
+msgid "Amendments to"
+msgstr "Enmiendas a"
+
+msgid "Amount of accounts"
+msgstr "Cantidad de cuentas"
+
+msgid "Amount of meetings"
+msgstr "Cantidad de reuniones"
+
+msgid "Amount of motions"
+msgstr "Cantidad de mociones"
+
+msgid "Amount of votes"
+msgstr "Cantidad de votos"
+
+msgid "An error occurred while voting."
+msgstr "Se ha producido un error al votar."
+
+msgid "An unknown error occurred."
+msgstr "Se ha producido un error desconocido."
+
+msgid "Anonymize votes"
+msgstr "Anonimizar los votos"
+
+msgid "Anonymizing can only be done after finishing a poll."
+msgstr "La anonimización sólo puede hacerse después de terminar una encuesta."
+
+msgid "Anonymous"
+msgstr "Anónimo"
+
+msgid "Answer to interposed question"
+msgstr "Respuesta a la pregunta formulada"
+
+msgid "Answer to intervention"
+msgstr "Respuesta a la intervención"
+
+msgid "Applause interval in seconds"
+msgstr "Intervalo de aplausos en segundos"
+
+msgid "Applause particle image URL"
+msgstr "URL de la imagen de las partículas de aplauso "
+
+msgid "Applause visualization"
+msgstr "Visualización de aplausos"
+
+msgid "Application update in progress."
+msgstr "Actualización de la solicitud en curso."
+
+msgid "Apply"
+msgstr "Aplicar"
+
+msgid "Arabic"
+msgstr "Árabe"
+
+msgid "Archive"
+msgstr "Archivo"
+
+msgid "Archived"
+msgstr "Archivado"
+
+msgid "Archived meetings"
+msgstr "Reuniones archivadas"
+
+msgid ""
+"Are you sure you want to activate this color set? This will change the "
+"colors in all meetings."
+msgstr ""
+"¿Está seguro que desea activar esta paleta de colores? Este cambio afectará "
+"a los colores de todas las reuniones."
+
+msgid "Are you sure you want to activate this meeting?"
+msgstr "¿Está seguro de que quiere activar este reunión?"
+
+msgid ""
+"Are you sure you want to add the following time onto every structure level?"
+msgstr "¿Está seguro que desea añadir este tiempo a cada nivel de estuctura?"
+
+msgid "Are you sure you want to anonymize all votes? This cannot be undone."
+msgstr ""
+"¿Está seguro de que quiere anonimizar todos los votos? Esto no se puede "
+"deshacer."
+
+msgid "Are you sure you want to archive this meeting?"
+msgstr "¿Está seguro de que quiere archivar este reunión?"
+
+msgid "Are you sure you want to clear all messages in this chat?"
+msgstr "¿Está seguro de que quiere borrar todos los mensajes de este chat?"
+
+msgid "Are you sure you want to clear all speakers of all lists?"
+msgstr ""
+"¿Está seguro de que quiere borrar todos los oradores de todas las listas?"
+
+msgid ""
+"Are you sure you want to delete all next speakers from this list of "
+"speakers?"
+msgstr ""
+"¿Está seguro/a de que eliminar todos/as los/as siguientes oradores/as de la "
+"lista de oradores/as?"
+
+msgid ""
+"Are you sure you want to delete all previous speakers from this list of "
+"speakers?"
+msgstr ""
+"¿Está seguro de que eliminar todos los oradores anteriores de la lista de "
+"oradores?"
+
+msgid "Are you sure you want to delete all selected elections?"
+msgstr "¿Está seguro de eliminar todas las elecciones seleccionadas?"
+
+msgid "Are you sure you want to delete all selected files and folders?"
+msgstr "¿Está seguro de eliminar todos los archivos y carpetas seleccionados?"
+
+msgid "Are you sure you want to delete all selected genders?"
+msgstr "¿Está seguro que desea eliminar todos géneros seleccionados?"
+
+msgid "Are you sure you want to delete all selected meetings?"
+msgstr "¿Está seguro de que desea eliminar todas las reuniones seleccionadas?"
+
+msgid "Are you sure you want to delete all selected motions?"
+msgstr "¿Está seguro de eliminar todas mociones actualmente seleccionadas?"
+
+msgid "Are you sure you want to delete all selected tags?"
+msgstr "¿Está seguro de eliminar todas etiquetas actualmente seleccionadas?"
+
+msgid ""
+"Are you sure you want to delete all speakers from this list of speakers?"
+msgstr "¿Está seguro de eliminar todos los oradores de la lista de oradores?"
+
+msgid "Are you sure you want to delete the editorial final version?"
+msgstr "¿Está seguro de que quiere eliminar la versión final de la redacción?"
+
+msgid "Are you sure you want to delete these accounts?"
+msgstr "¿Está seguro de eliminar estas cuentas?"
+
+msgid "Are you sure you want to delete this account?"
+msgstr "¿Está seguro de eliminar este cuenta?"
+
+msgid "Are you sure you want to delete this category and all subcategories?"
+msgstr "¿Está seguro de eliminar esta categoría y todas las subcategorías?"
+
+msgid "Are you sure you want to delete this change recommendation?"
+msgstr "¿Está seguro de eliminar esta recomendación de modificación?"
+
+msgid "Are you sure you want to delete this chat group?"
+msgstr "¿Está seguro/a de eliminar este grupo de chat? "
+
+msgid "Are you sure you want to delete this comment field?"
+msgstr "¿Está seguro de eliminar este campo de comentarios?"
+
+msgid "Are you sure you want to delete this committee?"
+msgstr "¿Está seguro de eliminar esta comisión?"
+
+msgid "Are you sure you want to delete this countdown?"
+msgstr "¿Está seguro de eliminar esta cuenta atrás?"
+
+msgid "Are you sure you want to delete this election?"
+msgstr "¿Está seguro de eliminar esta elección?"
+
+msgid "Are you sure you want to delete this entry?"
+msgstr "¿Está seguro de eliminar esta entrada?"
+
+msgid "Are you sure you want to delete this file?"
+msgstr "¿Está seguro de eliminar este archivo?"
+
+msgid "Are you sure you want to delete this gender?"
+msgstr "¿Está seguro de que desea eliminar este género?"
+
+msgid "Are you sure you want to delete this group?"
+msgstr "¿Está seguro de eliminar este grupo?"
+
+msgid "Are you sure you want to delete this meeting?"
+msgstr "¿Está seguro de eliminar este reunión?"
+
+msgid "Are you sure you want to delete this message?"
+msgstr "¿Está seguro de eliminar este mensaje?"
+
+msgid "Are you sure you want to delete this motion block?"
+msgstr "¿Está seguro de eliminar este bloque de moción?"
+
+msgid "Are you sure you want to delete this motion?"
+msgstr "¿Está seguro de que quiere eliminar esta moción?"
+
+msgid "Are you sure you want to delete this projector?"
+msgstr "¿Está seguro de eliminar este proyector?"
+
+msgid "Are you sure you want to delete this state?"
+msgstr "¿Está seguro de que desea eliminar este estado?"
+
+msgid "Are you sure you want to delete this structure level?"
+msgstr "¿Está seguro de que desea eliminar este nivel de estructura?"
+
+msgid "Are you sure you want to delete this tag?"
+msgstr "¿Está seguro de eliminar esta etiqueta?"
+
+msgid "Are you sure you want to delete this topic?"
+msgstr "¿Está seguro de eliminar este tema?"
+
+msgid "Are you sure you want to delete this vote?"
+msgstr "¿Está seguro de eliminar este voto?"
+
+msgid "Are you sure you want to delete this workflow?"
+msgstr "¿Está seguro de eliminar este flujo de trabajo?"
+
+msgid "Are you sure you want to discard all changes and update this form?"
+msgstr ""
+"¿Está seguro de que desea descartar todos los cambios y actualizaciones de "
+"este formulario?"
+
+msgid "Are you sure you want to discard this amendment?"
+msgstr "¿Está seguro de que quiere descartar esta enmienda?"
+
+msgid "Are you sure you want to duplicate this meeting?"
+msgstr "¿Está seguro de que quiere duplicar este reunión?"
+
+msgid ""
+"Are you sure you want to end this contribution which still has interposed "
+"question(s)?"
+msgstr ""
+"Aún hay una o más preguntas planteadas, ¿Está seguro/a de que desea terminar"
+" esta contribución?"
+
+msgid ""
+"Are you sure you want to generate new passwords for all selected "
+"participants?"
+msgstr ""
+"¿Está seguro de que quiere generar nuevas contraseñas para todos los "
+"participantes seleccionados?"
+
+msgid "Are you sure you want to irrevocably remove your point of order?"
+msgstr ""
+"¿Está seguro de que desea eliminar definitivamente su punto del orden?"
+
+msgid "Are you sure you want to make this file/folder public?"
+msgstr "¿Está seguro de que desea hacer pública esta carpeta o archivo?"
+
+msgid "Are you sure you want to number all agenda items?"
+msgstr ""
+"¿Está seguro de que quiere numerar todos los puntos del orden del día?"
+
+msgid ""
+"Are you sure you want to override the state of all motions of this motion "
+"block?"
+msgstr ""
+"¿Está seguro que quiere reemplazar el estado de todas las mociones de este "
+"bloque de mociones?"
+
+msgid "Are you sure you want to remove all selected items from the agenda?"
+msgstr "¿Está seguro de eliminar todos los puntos seleccionados de la agenda?"
+
+msgid "Are you sure you want to remove these participants?"
+msgstr "¿Está seguro/a de que quiere eliminar estos/as participantes?"
+
+msgid "Are you sure you want to remove this entry from the agenda?"
+msgstr "¿Está seguro de eliminar esta entrada de la agenda?"
+
+msgid "Are you sure you want to remove this motion from motion block?"
+msgstr "¿Está seguro de eliminar esta moción de este  bloque de mociones?"
+
+msgid "Are you sure you want to remove this participant?"
+msgstr "¿Está seguro/a de que quiere eliminar a este/a participante?"
+
+msgid ""
+"Are you sure you want to remove this speaker from the list of speakers?"
+msgstr "¿Está seguro de eliminar este orador de la lista de oradores?"
+
+msgid "Are you sure you want to remove yourself from this list of speakers?"
+msgstr "¿Está seguro de eliminarse de esta lista de oradores?"
+
+msgid "Are you sure you want to renumber all motions of this category?"
+msgstr ""
+"¿Está seguro de que quiere renumerar todas las mociones de esta categoría?"
+
+msgid "Are you sure you want to reset all options to default settings?"
+msgstr ""
+"¿Está seguro de que quiere restablecer todas las opciones a las "
+"predeterminadas?"
+
+msgid "Are you sure you want to reset all passwords to the default ones?"
+msgstr ""
+"¿Está seguro de que quiere restablecer todas las contraseñas a las "
+"predeterminadas?"
+
+msgid ""
+"Are you sure you want to reset the time to the last set value? It will be "
+"reset to:"
+msgstr ""
+"Está seguro de que desea reestablecer el tiempo al último valor establecido?"
+" Se reestablecerá a:"
+
+msgid "Are you sure you want to reset this vote?"
+msgstr "¿Está seguro de que quiere reiniciar esta votación?"
+
+msgid "Are you sure you want to send an invitation email to the user?"
+msgstr ""
+"¿Está seguro/a de que quiere enviar una invitación por un correo electrónico"
+" de invitación al/a la usuario/a?"
+
+msgid "Are you sure you want to send an invitation email?"
+msgstr "¿Está seguro de que desea enviar un correo electrónico de invitación?"
+
+msgid "Are you sure you want to send emails to all selected participants?"
+msgstr ""
+"¿Está seguro de que quiere enviar correos electrónicos a todos los "
+"participantes seleccionados?"
+
+msgid "Are you sure you want to stop this voting?"
+msgstr "¿Está seguro de que quiere parar esta votación?"
+
+msgid "Are you sure you want to submit a point of order?"
+msgstr "¿Está seguro de que quiere presentar una cuestión de orden?"
+
+msgid "Are you sure you want to unpublish this file/folder?"
+msgstr "¿Está seguro de que quiere publicar este archivo o carpeta?"
+
+msgid "As of"
+msgstr "A partir de"
+
+msgid "As recommendation"
+msgstr "Como recomendación"
+
+msgid "Ask, default no"
+msgstr "Preguntar, por defecto no"
+
+msgid "Ask, default yes"
+msgstr "Preguntar, por defecto sí"
+
+msgid "At least"
+msgstr "al menos"
+
+msgid "At most"
+msgstr "Como máximo"
+
+msgid "Attachments"
+msgstr "Documentos adjuntos"
+
+msgid ""
+"Attention: Accounts will add to the default group of each meeting only. If "
+"another group is intended please use the 'Add to meetings' dialog in account"
+" detail view."
+msgstr ""
+"Atención: Las cuentas se añadirán únicamente al grupo por defecto de cada "
+"reunión. Si se desea otro grupo, utilice el cuadro de diálogo \"Añadir a las"
+" reuniones\" en la vista detallada de la cuenta."
+
+msgid ""
+"Attention: Existing home committees and external status will be overwritten."
+msgstr ""
+"Atención: Se sobrescribirán los comités existentes y el estado externo."
+
+msgid "Attention: First enter the wifi data in [Settings > General]"
+msgstr ""
+"Atención: Primero introduzca los datos del wifi en [Opciones > General]"
+
+msgid "Attention: Not selected accounts will be merged and then deleted."
+msgstr "Atención: Las cuentas no seleccionadas serán agrupadas y eliminadas."
+
+msgid "Attention: This action cannot be undone!"
+msgstr "Atención: Esta acción no se puede deshacer."
+
+msgid "Attribute mapping (JSON)"
+msgstr "Asignación de atributos (JSON)"
+
+msgid "Automatically open the microphone for new conference speakers"
+msgstr ""
+"Abrir automáticamente el micrófono para los nuevos oradores de la "
+"conferencia"
+
+msgid "Automatically open the web cam for new conference speakers"
+msgstr ""
+"Abrir automáticamente la webcam para los nuevos oradores de la conferencia"
+
+msgid "Autopilot"
+msgstr "Piloto automático"
+
+msgid "Autopilot widgets"
+msgstr "Complementos de Autopilot"
+
+msgid "Autoupdate unhealthy"
+msgstr "Actualización automática insalubre"
+
+msgid "Available sizes are 10, 11 and 12"
+msgstr "Las tallas disponibles son 10, 11 y 12"
+
+msgid "Available votes"
+msgstr "Votos disponibles"
+
+msgid "Back"
+msgstr "Atrás"
+
+msgid "Back to OpenSlides"
+msgstr "Volver a OpenSlides"
+
+msgid "Back to login"
+msgstr "Volver al inicio"
+
+msgid "Background color"
+msgstr "Color de fondo"
+
+msgid "Ballot"
+msgstr "Votación"
+
+msgid "Ballot anonymized"
+msgstr "Voto anónimo"
+
+msgid "Ballot created"
+msgstr "Votación creada"
+
+msgid "Ballot deleted"
+msgstr "Votación eliminada"
+
+msgid "Ballot opened"
+msgstr "Votación abierta"
+
+msgid "Ballot papers"
+msgstr "Papeletas de votación"
+
+msgid "Ballot published"
+msgstr "Votación publicada"
+
+msgid "Ballot reset"
+msgstr "Votación restableciado"
+
+msgid "Ballot started"
+msgstr "Votación iniciada"
+
+msgid "Ballot stopped"
+msgstr "Votación detenida"
+
+msgid "Ballot stopped/published"
+msgstr "Votación detenida/ publicada"
+
+msgid "Ballot updated"
+msgstr "Votación actualizada"
+
+msgid "Ballots"
+msgstr "Votaciones"
+
+msgid "Ballots cast"
+msgstr "Votos emitidos"
+
+msgid "Base folder"
+msgstr "Directorio básico"
+
+msgid "Begin speech"
+msgstr "Empezar el discurso"
+
+msgid "Blank between prefix and number, e.g. 'A 001'."
+msgstr "Espacio en blanco entre el prefijo y el número, por ejemplo, \"A 001\"."
+
+msgid "Blockquote"
+msgstr "Cita en bloque"
+
+msgid "Bold"
+msgstr "Negrita"
+
+msgid "Bullet list"
+msgstr "Lista de puntos"
+
+msgid "Button text"
+msgstr "Botón de texto"
+
+msgid "CSV import"
+msgstr "Importación de CSV"
+
+msgid "CSV options"
+msgstr "Opciones de CSV"
+
+msgid "Calendar"
+msgstr "Calendario"
+
+msgid "Call list"
+msgstr "Lista de llamadas"
+
+msgid "Called"
+msgstr "Llamado"
+
+msgid "Called with"
+msgstr "Llamada con"
+
+msgid "Can activate and deactivate logos and fonts under > [Files]."
+msgstr "Puede activar y desactivar registros y fuentes en >[Archivos]"
+
+msgid ""
+"Can add or delete speakers to or from the list of speakers, mark, sort, "
+"start/stop and open/close the list of speakers."
+msgstr ""
+"Puede añadir o eliminar oradores/as de la lista de oradores/as; marcar, "
+"ordenar, iniciar o detener, y abrir o cerrar la lista de oradores/as."
+
+msgid ""
+"Can add their name to the list of candidates in the [Search for candidates] "
+"phase."
+msgstr ""
+"Puede añadir su nombre a la lista de candidatos en la fase [Búsqueda de "
+"candidatos]."
+
+msgid "Can change the presence status of other participants."
+msgstr "Puede cambiar el estado de presencialidad de otros/as participantes."
+
+msgid "Can create amendments"
+msgstr "Puede crear enmiendas"
+
+msgid ""
+"Can create amendments and modify them later, depending on the workflow, but "
+"cannot delete them."
+msgstr ""
+"Puede crear enmiendas y modificarlas más tarde, dependiendo del flujo de "
+"trabajo, pero no puede eliminarlas."
+
+msgid "Can create motions"
+msgstr "Puede crear mociones"
+
+msgid ""
+"Can create motions and modify them later, depending on the workflow, but "
+"cannot delete them."
+msgstr ""
+"Puede crear mociones y modificarlas más tarde, dependiendo del flujo de "
+"trabajo, pero no puede eliminarlas."
+
+msgid "Can create, change, delete tags for the agenda and for motions."
+msgstr ""
+"Puede crear, cambiar, or eliminar etiquetas para la agendas y las mociones."
+
+msgid "Can create, change, start/stop and delete polls."
+msgstr "Puede crear, cambiar, eliminar e iniciar o detener encuestas."
+
+msgid "Can create, configure, control and delete projectors."
+msgstr "Puede crear, configurar, controlar y eliminar proyectores."
+
+msgid ""
+"Can create, modify and delete elections and candidate lists, as well as "
+"start/stop and reset ballots. "
+msgstr ""
+"Puede crear, modificar y eliminar elecciones y listas de candidatos, así "
+"como iniciar o detener y reiniciar papeletas."
+
+msgid ""
+"Can create, modify and delete motions and votings, amendments and change "
+"recommendations, and edit the metadata of a motion. Including the management"
+" of categories, motion blocks, tags, workflows and comment fields."
+msgstr ""
+"Puede crear, modificar y eliminar mociones, votaciones y enmiendas; cambiar "
+"recomendaciones, y eliminar los metadatos de una moción. Incluyendo las "
+"categorias administrativas, bloques de mociones, etiquetas, flujos de "
+"trabajo y comentarios."
+
+msgid ""
+"Can create, modify and delete topics, add motions and elections to the "
+"agenda, sort, number and tag agenda items."
+msgstr ""
+"Puede crear, modificar y eliminar temas, añadir mociones y elecciones a la "
+"agenda, ordenar, numerar y etiquetar los elementos de la agenda."
+
+msgid ""
+"Can create, modify, delete chat groups and define permissions.\n"
+"\n"
+"Note: The chat menu item becomes visible to all participants, except admins, as soon as a chat has been created."
+msgstr ""
+"Puede crear, modificar, eliminar chats grupales y definir permisos.\n"
+"\n"
+"Nota: El elemento del menú de chat se hace visible para todos/as los/as participantes, excepto los/as administradores/as, tan pronto como se crea un chat."
+
+msgid ""
+"Can create, modify, delete participant datasets and administrate group "
+"permissions."
+msgstr ""
+"Puede crear, modificar, eliminar conjuntos de participantes y administrar "
+"los permisos del grupo."
+
+msgid "Can create, modify, start/stop and delete ballots."
+msgstr "Puede crear, modificar, eliminar, iniciar o detener votos."
+
+msgid "Can create, modify, start/stop and delete votings."
+msgstr "Puede crear, modificar, eliminar, iniciar o detener votaciones."
+
+msgid "Can edit all moderation notes."
+msgstr "Puede editar todas las notas de moderación."
+
+msgid ""
+"Can edit and assign the following motion metadata: Submitter, state, "
+"recommendation, category, motion blocks and tags."
+msgstr ""
+"Puede editar y asignar los siguientes metadatos de la moción: Remitente, "
+"estado, recomendación, categoría, bloques de moción y etiquetas."
+
+msgid "Can edit own delegation"
+msgstr "Puede editar su propia delegación"
+
+msgid "Can forward motions"
+msgstr "Puede adelantar mociones"
+
+msgid "Can forward motions to committee"
+msgstr "Puede remitir las mociones a el comité"
+
+msgid ""
+"Can forward motions to other meetings within the OpenSlides instance.\n"
+"\n"
+"Further requirements:\n"
+"1. forwarding hierarchy must be set at the organizational level in the committee.\n"
+"2. target meeting must be created.\n"
+"3. forwarding must be activated in the workflow in the state."
+msgstr ""
+"Puede reenviar mociones a otras reuniones dentro de la misma instancia de OpenSlides.\n"
+"\n"
+"Requisitos adicionales:\n"
+"1. La jerarquía de reenvío debe establecerse a nivel organizativo en el comité.\n"
+"2. Debe crearse una reunión de destino.\n"
+"3. El reenvío debe activarse en el flujo de trabajo en el estado."
+
+msgid "Can manage agenda"
+msgstr "Puede manejar la agenda"
+
+msgid "Can manage ballots"
+msgstr "Puede gestionar votos"
+
+msgid "Can manage elections"
+msgstr "Puede manejar las elecciones"
+
+msgid "Can manage files"
+msgstr "Puede manejar los archivos"
+
+msgid "Can manage list of speakers"
+msgstr "Puede manejar la lista de oradores"
+
+msgid "Can manage logos and fonts"
+msgstr "Puede manejar logos y fuentes"
+
+msgid "Can manage moderation notes"
+msgstr "Puede gestionar notas de moderación"
+
+msgid "Can manage motion metadata"
+msgstr "Puede gestionar los metadatos de moción"
+
+msgid "Can manage motion polls"
+msgstr "Puede manejar encuestas de mociones"
+
+msgid "Can manage motions"
+msgstr "Puede manejar las mociones"
+
+msgid "Can manage participants"
+msgstr "Puede manejar los participantes"
+
+msgid "Can manage polls"
+msgstr "Puede gestionar las encuestas"
+
+msgid "Can manage presence of others"
+msgstr "Puede gestionar la presencia de otros"
+
+msgid "Can manage settings"
+msgstr "Puede gestionar los ajustes"
+
+msgid "Can manage tags"
+msgstr "Puede manejar etiquetas"
+
+msgid "Can manage the chat"
+msgstr "Puede gestionar el chat"
+
+msgid "Can manage the projector"
+msgstr "Puede manejar el proyector"
+
+msgid "Can modify existing participants, but cannot create or delete them."
+msgstr ""
+"Puede modificar participantes existentes pero no puede crearlos o "
+"eliminarlos."
+
+msgid "Can nominate another participant"
+msgstr "Puede designar a otro participante"
+
+msgid "Can nominate oneself"
+msgstr "Puede designar a uno mismo"
+
+msgid ""
+"Can nominate other participants as candidates.\n"
+"\n"
+"Requires group permission: [Can see participants]"
+msgstr ""
+"Puede nominar a otros participantes como candidatos.\n"
+"\n"
+"Requiere el permiso del grupo: [Puede ver a los participantes]"
+
+msgid "Can not import because of errors"
+msgstr "No se puede importar a causa de errores."
+
+msgid "Can put oneself on the list of speakers"
+msgstr "Puede ponerse en la lista de oradores"
+
+msgid "Can receive motions"
+msgstr "Puede recibir mociones"
+
+msgid "Can receive motions from committee"
+msgstr "Puede recibir mociones de la comisión"
+
+msgid "Can see agenda"
+msgstr "Puede ver la agenda"
+
+msgid "Can see all internal topics, schedules and comments."
+msgstr "Puede ver todos los temas internos, programas y comentarios."
+
+msgid "Can see all lists of speakers"
+msgstr "Puede ver toda la lista de oradores"
+
+msgid "Can see all moderation notes in each list of speakers."
+msgstr "Puede ver todas las notas de moderación en cada lista de oradores."
+
+msgid "Can see elections"
+msgstr "Puede ver las elecciones "
+
+msgid ""
+"Can see email, username, membership number, SSO identification and locked "
+"out state of all participants."
+msgstr ""
+"Puede ver el correo electrónico, nombre de usuario, número de miembro, "
+"identificador SSO y estado de bloqueo de todos los participantes."
+
+msgid "Can see files"
+msgstr "Puede ver los archivos"
+
+msgid "Can see history"
+msgstr "Puede ver la historia"
+
+msgid "Can see internal items and time scheduling of agenda"
+msgstr ""
+"Puede ver los puntos internos y la programación del tiempo de la agenda"
+
+msgid "Can see list of speakers"
+msgstr "Puede ver la lista de oradores"
+
+msgid "Can see moderation notes"
+msgstr "Puede ver las notas de moderación"
+
+msgid "Can see motions"
+msgstr "Puede ver las mociones"
+
+msgid "Can see motions in internal state"
+msgstr "Puede ver las mociones en estado interno"
+
+msgid ""
+"Can see motions in the internal state that are limited in the workflow under Restrictions with the same description.\n"
+"\n"
+"Tip: Cross-check desired visibility of motions with test delegate account. "
+msgstr ""
+"Puede ver las acciones en el estado interno que están limitadas en el flujo de trabajo en Restricciones con la misma descripción.\n"
+"\n"
+"Consejo: Compare la visibilidad deseada de las acciones con la cuenta del/de la delegado/a de prueba. "
+
+msgid "Can see origin motion"
+msgstr "Puede ver la moción original"
+
+msgid "Can see participants"
+msgstr "Puede ver a los participantes"
+
+msgid "Can see sensitive data"
+msgstr "Puede ver datos sensibles"
+
+msgid "Can see the Agenda menu item and all public topics in the agenda."
+msgstr ""
+"Puede ver el elemento Agenda del menú y todos los temas públicos de la "
+"agenda."
+
+msgid ""
+"Can see the Autopilot menu item with all content for which appropriate "
+"permissions are set."
+msgstr ""
+"Puede ver el elemento Piloto Automático del menú con todo su contenido "
+"acorde a su nivel de permisos."
+
+msgid ""
+"Can see the Files menu item and all shared folders and files.\n"
+"\n"
+"Note: Sharing of folders and files may be restricted by group assignment."
+msgstr ""
+"Puede ver el elemento Archivos del menú y todas las carpetas y archivos compartidos.\n"
+"\n"
+"Nota: El uso compartido de carpetas y archivos puede estar restringido por la asignación de grupos."
+
+msgid ""
+"Can see the History menu item with the history of processing timestamps for motions, elections and participants.\n"
+"\n"
+"Note: For privacy reasons, it is recommended to limit the rights to view the History significantly."
+msgstr ""
+"Puede ver el elemento Historial del menú con el historial de procesamiento de marcas de tiempo para mociones, elecciones y participantes.\n"
+"\n"
+"Nota: Por motivos de privacidad, se recomienda limitar considerablemente los derechos para ver el Historial."
+
+msgid "Can see the Home menu item."
+msgstr "Puede ver el elemento Inicio en el menú."
+
+msgid ""
+"Can see the Motions menu item and all motions unless they are limited by "
+"access restrictions in the workflow."
+msgstr ""
+"Puede ver el elemento Mociones y todas las mociones a menos menos que estén "
+"limitados por restricciones de acceso en el flujo de trabajo."
+
+msgid ""
+"Can see the Projector menu item and all projectors (in the Autopilot as well"
+" as in the Projector menu item)"
+msgstr ""
+"Se puede ver el elemento Proyector del menú  y todos los proyectores (tanto "
+"en el Piloto Automático como en el elemento Proyector del menú)."
+
+msgid ""
+"Can see the Settings menu item and edit all settings as well as the start "
+"page of the meeting."
+msgstr ""
+"Puede ver el elemento Configuración del menú y editar todos los ajustes, así"
+" como la página de inicio de la reunión."
+
+msgid "Can see the autopilot"
+msgstr "Puede ver el piloto automático"
+
+msgid "Can see the front page"
+msgstr "Puede ver la página inicial"
+
+msgid "Can see the live stream"
+msgstr "Puede ver el livestream"
+
+msgid ""
+"Can see the livestream if there is a livestream URL entered in > [Settings] "
+"> [Livestream]."
+msgstr ""
+"Se puede ver la transmisión en directo si se ha introducido una URL de "
+"transmisión en directo en > [Configuración] > [Transmisión en directo]."
+
+msgid ""
+"Can see the menu item Elections, including the list of candidates and results.\n"
+"\n"
+"Note: The right to vote is defined directly in the ballot."
+msgstr ""
+"Puede ver el elemento Elecciones del menú, incluyendo la lista de candidatos/as y resultados.\n"
+"\n"
+"Nota: El derecho a voto se define directamente en la papeleta. "
+
+msgid ""
+"Can see the menu item Participants and therefore the following data from all participants:\n"
+"Personal data: Name, pronoun, gender.\n"
+"Meeting specific information: Structure level, Group, Participant number, About me, Presence status."
+msgstr ""
+"Puede ver el elemento Participantes del menú y, por lo tanto, los siguientes datos de todos/as los/as participantes:\n"
+"Datos personales: nombre, pronombre, género.\n"
+"Información específica de la reunión: nivel de estructura, grupo, número de participante, \"Sobre mí\", estado de presencia."
+
+msgid "Can see the projector"
+msgstr "Puede ver el proyector"
+
+msgid "Can set and remove own delegation."
+msgstr "Puede eliminar su propia delegación."
+
+msgid "Can support motions"
+msgstr "Puede apoyar mociones"
+
+msgid ""
+"Can support motions. The support function must be enabled in > [Settings] > "
+"[Motions] as well as for the corresponding state in > [Workflow]."
+msgstr ""
+"Puede apoyar mociones. La función de apoyo debe ser activada en > [Opciones]"
+" > [Mociones] así como su estado correspondiente en > [Flujo de trabajo]."
+
+msgid "Can update participants"
+msgstr "Puede actualizar participantes"
+
+msgid ""
+"Can upload, modify and delete files, administrate folders and change access "
+"restrictions."
+msgstr ""
+"Puede subir, modificar y descargar archivos, administrar carpetas y cambiar "
+"las restricciones de acceso."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Cancel edit"
+msgstr "Cancelar edición"
+
+msgid "Cancel editing without saving"
+msgstr "Cancelar la edición sin guardar"
+
+msgid "Candidate"
+msgstr "Candidato"
+
+msgid "Candidate added"
+msgstr "Candidato añadido"
+
+msgid "Candidate removed"
+msgstr "Candidato eliminado"
+
+msgid "Candidates"
+msgstr "Los candidatos"
+
+msgid "Cannot create meeting without administrator."
+msgstr "No puede crear una reunión sin un administrador."
+
+msgid "Cannot delete published files"
+msgstr "No puede eliminar archivos publicados"
+
+msgid "Cannot do that in demo mode!"
+msgstr "¡No se puede hacer eso en el modo demo!"
+
+msgid "Cannot forward motions"
+msgstr "No puede reenviar mociones"
+
+msgid "Cannot move published files"
+msgstr "No puede mover archivos publicados"
+
+msgid "Cannot receive motions"
+msgstr "No puede recibir mociones"
+
+msgid "Categories"
+msgstr "Categorías"
+
+msgid "Category"
+msgstr "Categoría"
+
+msgid "Category changed"
+msgstr "Categoría modificada"
+
+msgid "Category removed"
+msgstr "Categoría eliminada"
+
+msgid "Category set to {}"
+msgstr "Categoría establecida en {}"
+
+msgid "Center"
+msgstr "Centro"
+
+msgid "Change color set"
+msgstr "Cambiar paleta de colores"
+
+msgid "Change paragraph"
+msgstr "Cambiar el párrafo"
+
+msgid "Change password"
+msgstr "Cambiar contraseña"
+
+msgid "Change password for"
+msgstr "Cambiar contraseña para"
+
+msgid "Change presence"
+msgstr "Cambiar presencia"
+
+msgid "Change recommendation"
+msgstr "Recomendación de modificación"
+
+msgid "Change recommendations"
+msgstr "Recomendaciones de modificación"
+
+msgid "Change your delegation"
+msgstr "Cambiar mi delegación"
+
+msgid "Changed by"
+msgstr "Cambiado por"
+
+msgid "Changed title"
+msgstr "Título modificado"
+
+msgid "Changed version"
+msgstr "Versión cambiada"
+
+msgid "Changed version in line"
+msgstr "Versión cambiada en línea"
+
+msgid "Changes"
+msgstr "Cambios"
+
+msgid "Changes of all settings group will be lost!"
+msgstr "¡Los cambios de todos los grupos de opciones se perderán!"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "Chat groups"
+msgstr "Grupos de chat"
+
+msgid "Check datastore"
+msgstr "Comprobar el almacén de datos"
+
+msgid "Check in or check out participants based on their participant numbers:"
+msgstr ""
+"Registrar la entrada o la salida de los participantes en función de su "
+"número:"
+
+msgid "Checkmate! You lost!"
+msgstr "¡Jaque mate! ¡Perdiste!"
+
+msgid "Checkmate! You won!"
+msgstr "¡Jaque mate! ¡Ganaste!"
+
+msgid "Chess"
+msgstr "Ajedrez"
+
+msgid "Choice"
+msgstr "Elección"
+
+msgid "Choose 0 to disable Intervention."
+msgstr "Elige 0 para desactivar Intevation."
+
+msgid ""
+"Choose 0 to disable speaking times widget for structure level countdowns."
+msgstr ""
+"Elige 0 para desactivar el complemento contador de intervenciones para la "
+"cuenta atrás a nivel de estructura."
+
+msgid "Choose 0 to disable the supporting system."
+msgstr "Seleccione 0 para desactivar el sistema de apoyo."
+
+msgid "Chyron"
+msgstr "Leyenda"
+
+msgid "Chyron agenda item, background color"
+msgstr "Leyenda del punto del orden del día, color de fondo"
+
+msgid "Chyron agenda item, font color"
+msgstr "Leyenda del punto del orden del día, color de fuente"
+
+msgid "Chyron speaker name"
+msgstr "Leyenda del nombre del orador"
+
+msgid "Chyron speaker, background color"
+msgstr "Leyenda del orador, color de fondo"
+
+msgid "Chyron speaker, font color"
+msgstr "Leyenda del orador, color de fuente"
+
+msgid "Clear"
+msgstr "Borrar"
+
+msgid "Clear all filters"
+msgstr "Borrar todos los filtros"
+
+msgid "Clear all list of speakers"
+msgstr "Borrar toda la lista de oradores"
+
+msgid "Clear current projection"
+msgstr "Eliminar proyección actual"
+
+msgid "Clear formatting"
+msgstr "Eliminar formato"
+
+msgid "Clear list"
+msgstr "Borrar la lista"
+
+msgid "Clear motion block"
+msgstr "Borrar el bloque de mociones"
+
+msgid "Clear recommendation"
+msgstr "Borrar recomendación"
+
+msgid "Clear tags"
+msgstr "Borrar etiquetas"
+
+msgid "Click here to vote!"
+msgstr "¡Pulse aquí para votar!"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Close edit mode"
+msgstr "Cerrar modo edición"
+
+msgid "Close list of speakers"
+msgstr "Cerrar lista de oradores"
+
+msgid "Closed"
+msgstr "Cerrado"
+
+msgid "Closed items"
+msgstr "Elementos cerrados"
+
+msgid "Collapse all"
+msgstr "Colapsar todo"
+
+msgid "Collision with existing change recommendation"
+msgstr "Interferencia con la recomendación de cambios existente "
+
+msgid "Color"
+msgstr "Color"
+
+msgid "Color set"
+msgstr "Paleta de color"
+
+msgid "Column separator"
+msgstr "Separador de columnas"
+
+msgid "Comment"
+msgstr "Comentario"
+
+msgid "Comment created"
+msgstr "Comentario creado"
+
+msgid "Comment deleted"
+msgstr "Comentario eliminado"
+
+msgid "Comment fields"
+msgstr "Campos de comentarios"
+
+msgid "Comment section"
+msgstr "Sección de comentarios"
+
+msgid "Comment sections"
+msgstr "Secciones de comentarios"
+
+msgid "Comment updated"
+msgstr "Comentario actualizado"
+
+msgid "Comment {} created"
+msgstr "Comentario {} creado"
+
+msgid "Comment {} deleted"
+msgstr "Comentario {} eliminado"
+
+msgid "Comment {} updated"
+msgstr "Comentario {} actualizado"
+
+msgid "Comments"
+msgstr "Comentarios"
+
+msgid "Committee"
+msgstr "Comité"
+
+msgid "Committee Management Level changed"
+msgstr "Comité Nivel de gestión modificado"
+
+msgid "Committee admin"
+msgstr "Comité de administración"
+
+msgid "Committee management"
+msgstr "Gestión del Comité"
+
+msgid "Committee managers"
+msgstr "Responsables de la comisión"
+
+msgid "Committee name"
+msgstr "Nombre del comité"
+
+msgid "Committees"
+msgstr "Comités"
+
+msgid "Committees and meetings"
+msgstr "Comisiones y reuniones"
+
+msgid "Committees created"
+msgstr "Comités creados"
+
+msgid "Committees updated"
+msgstr "Comités actualizados"
+
+msgid "Committees with errors"
+msgstr "Comités con errores"
+
+msgid "Committees with warnings: affected cells will be skipped"
+msgstr "Comités con advertencias: Las celdas afectadas serán omitidas"
+
+msgid "Conference room"
+msgstr "Sala de conferencias"
+
+msgid "Confirm new password"
+msgstr "Confirme contraseña nueva"
+
+msgid "Confirmation of the nomination list"
+msgstr "Confirmación de la lista de participantes"
+
+msgid "Congratuations! Your browser is supported by OpenSlides."
+msgstr "¡Felicidades! Su navegador es compatible con OpenSlides."
+
+msgid "Connect 4"
+msgstr "Conecta 4"
+
+msgid "Connect all users to live conference automatically."
+msgstr ""
+"Conecte a todos/as los/as usuarios/as a la conferencia en vivo "
+"automáticamente."
+
+msgid "Content"
+msgstr "Contenido"
+
+msgid "Continue livestream"
+msgstr "Continuar la transmisión en vivo"
+
+msgid "Continuous text"
+msgstr "Texto continuo"
+
+msgid "Contra"
+msgstr "Contra"
+
+msgid "Contra speech"
+msgstr "Contra discurso"
+
+msgid "Contribution"
+msgstr "Contribución"
+
+msgid "Contributions"
+msgstr "Contribuciones"
+
+msgid "Copy report to clipboard"
+msgstr "Copiar reporte al portapapeles"
+
+msgid "Count completed requests to speak"
+msgstr "Contar las solicitudes de palabra completadas"
+
+msgid "Count logged-in users"
+msgstr "Contar usuarios/as conectados/as"
+
+msgid "Countdown"
+msgstr "Cuenta atrás"
+
+msgid "Countdowns"
+msgstr "Cuentas regresivas"
+
+msgid "Counter speech"
+msgstr "Discurso de contestación"
+
+msgid "Counting of votes is in progress ..."
+msgstr "El recuento de votos está en curso ..."
+
+msgid "Couple countdown with the list of speakers"
+msgstr "Enlace cuentas regresivas con la lista de oradores"
+
+msgid "Create"
+msgstr "Crear"
+
+msgid "Create editorial final version"
+msgstr "Crear la versión final editorial"
+
+msgid "Create subitem"
+msgstr "Crear subelemento"
+
+msgid "Create user"
+msgstr "Crear usuario/a"
+
+msgid "Creating PDF file ..."
+msgstr "Creación de un archivo PDF ..."
+
+msgid "Creation"
+msgstr "Creación"
+
+msgid "Creation date"
+msgstr "Fecha de creación"
+
+msgid "Current agenda item"
+msgstr "Punto actual del orden del dia"
+
+msgid "Current date"
+msgstr "Fecha actual"
+
+msgid "Current list of speakers"
+msgstr "Lista de oradores actual"
+
+msgid "Current list of speakers (as slide)"
+msgstr "Lista actualizada de ponentes (como diapositiva)"
+
+msgid "Current slide"
+msgstr "Diapositiva actual"
+
+msgid "Current speaker"
+msgstr "Ponente actual"
+
+msgid "Current speaker / structure level"
+msgstr "Ponente actual / nivel de estructura"
+
+msgid "Current speaker chyron"
+msgstr "Leyenda del orador actual"
+
+msgid "Current window"
+msgstr "Ventana actual"
+
+msgid "Currently no livestream available."
+msgstr "Actualmente no hay transmisión en vivo disponible."
+
+msgid "Currently projected"
+msgstr "Actualmente proyectado"
+
+msgid "Custom aspect ratio"
+msgstr "Relación de aspecto personalizada"
+
+msgid "Custom number of ballot papers"
+msgstr "Cantidad de papeletas personalizadas"
+
+msgid "Custom translations"
+msgstr "Traducciones personalizadas"
+
+msgid "Customize autopilot"
+msgstr "Personalizar piloto automático"
+
+msgid "Dark mode"
+msgstr "Modo oscuro"
+
+msgid "Dashboard"
+msgstr "Panel de control"
+
+msgid "Datastore is corrupt! See the console for errors."
+msgstr ""
+"El almacén de datos está corrupto. Consulte la consola para ver los errores."
+
+msgid "Datastore is ok!"
+msgstr "¡El almacén de datos está bien!"
+
+msgid "Decision"
+msgstr "Decisión"
+
+msgid "Default"
+msgstr "Predeterminado"
+
+msgid "Default 100 % base"
+msgstr "Base predeterminada del 100%"
+
+msgid "Default election method"
+msgstr "Método de elección predeterminado"
+
+msgid "Default encoding for all CSV exports"
+msgstr "Codificación por defecto para todas las exportaciones CSV"
+
+msgid "Default group"
+msgstr "Grupo por defecto"
+
+msgid "Default groups with voting rights"
+msgstr "Grupos por defecto con derecho a voto"
+
+msgid "Default line numbering"
+msgstr "Numeración de líneas predeterminada"
+
+msgid ""
+"Default speaking time contingent for parliamentary groups (structure levels)"
+" in seconds"
+msgstr ""
+"Tiempo de intervención predeterminado para los grupos parlamentarios "
+"(niveles de estructura) en segundos"
+
+msgid ""
+"Default text version for change recommendations and projection of motions"
+msgstr ""
+"Versión predeterminada del texto para recomendaciones de cambio y proyección"
+" de mociones."
+
+msgid "Default visibility for new agenda items (except topics)"
+msgstr ""
+"Visibilidad predeterminado de los nuevos puntos del orden del día (excepto "
+"los temas)"
+
+msgid "Default vote weight"
+msgstr "Peso de la votación predeterminado"
+
+msgid "Default voting duration"
+msgstr "Duración de la votación por defecto"
+
+msgid "Default voting method"
+msgstr "Método de votación predeterminado"
+
+msgid "Default voting type"
+msgstr "Tipo de votación predeterminado"
+
+msgid ""
+"Defines for the selected state which groups have access:\n"
+"- If no option is selected, the motions in the selected state are visible to all; The prerequisite for this is group permission: [Can see motions].\n"
+"- Selecting one or more options restricts access to those groups for which the selected authorization option is defined under > [Participants] > [Groups].\n"
+"\n"
+"Hint: Administrators always have full access."
+msgstr ""
+"Declara para el estado seleccionado qué grupos tienen acceso:\n"
+"- Si no se selecicona ninguna opción, las mociones serán visibles para todos; El prerrequisito para este permiso de grupo es: [Puede ver mociones].\n"
+"- Al seleccionar uno o más grupos se restringe el acceso a aquellos grupos para los que se ha definido la opción de autorización seleccionada en > [Participantes] > [Groups].\n"
+"\n"
+"Pista: Los administradores siempre tienen acceso completo."
+
+msgid "Defines the colour for the state button."
+msgstr "Declara el color para el botón de estado."
+
+msgid ""
+"Defines the maximum deflection. Entering zero will use the amount of present"
+" participants instead."
+msgstr ""
+"Define la desviación máxima. Si se introduce cero, se utilizará la cantidad "
+"de participantes presentes en su lugar."
+
+msgid ""
+"Defines the minimum deflection which is required to recognize applause."
+msgstr "Define la desviación mínima necesaria para reconocer los aplausos."
+
+msgid "Defines the time in which applause amounts are add up."
+msgstr "Define el tiempo en el que se suman los montos de los aplausos."
+
+msgid ""
+"Defines the wording of the button to change the state. Button is visible if the corresponding state is defined in \"Submitter may set state to\".\n"
+"\n"
+"Example: \n"
+"1. State \"in progress\": \"Submitter may set state to\" = \"submitted\"\n"
+"2. State \"submitted\": \"Button text\" = \"Submit motion\"\n"
+"=> This enables a submit button in state \"in progress\"."
+msgstr ""
+"Define el texto del botón para cambiar el estado. El botón es visible si el estado correspondiente está definido en \"El remitente puede establecer el estado en\".\n"
+"\n"
+"Ejemplo: \n"
+"1. Estado \"en curso\": \"El remitente puede establecer el estado en\" = \"enviado\"\n"
+"2. Estado \"enviado\": \"Texto del botón\" = \"Enviar moción\"\n"
+"=> Esto habilita un botón de envío en el estado \"en curso\"."
+
+msgid ""
+"Defines the wording of the recommendation that belongs to this state.\n"
+"Example: State = Accepted / Recommendation = Acceptance.\n"
+"\n"
+"To activate the recommendation system, a recommender (for example, a motion committee) must be defined under > [Settings] > [Motions] > [Name of recommender].\n"
+"Example recommender: motion committee\n"
+"\n"
+"Additional information:\n"
+"In combination with motion blocks, the recommendation of multiple motions can be followed simultaneously."
+msgstr ""
+"Define el texto de la recomendación que pertenece a este estado.\n"
+"Ejemplo: Estado = Aceptado / Recomendación = Aceptación.\n"
+"\n"
+"Para activar el sistema de recomendaciones, se debe definir un recomendador (por ejemplo, un comité de mociones) en > [Configuración] > [Mociones] > [Nombre del recomendador].\n"
+"Ejemplo de recomendador: comité de mociones\n"
+"\n"
+"Información adicional:\n"
+"En combinación con los bloques de mociones, se puede seguir simultáneamente la recomendación de varias mociones."
+
+msgid "Defines which states can be selected next in the workflow."
+msgstr ""
+"Declara qué estados pueden ser seleccionados a continuación en el flujo de "
+"trabajo."
+
+msgid "Delegation of vote"
+msgstr "Delegación de voto."
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Delete color set"
+msgstr "Eliminar paleta de colores"
+
+msgid "Delete editorial final version"
+msgstr "Eliminar la versión final de la editorial"
+
+msgid "Delete projector"
+msgstr "Borrar proyector"
+
+msgid "Deleted user"
+msgstr "Usuario/a eliminado/a"
+
+msgid "Deleting this motion will also delete the amendments."
+msgstr "Eliminar esta moción también eliminará sus enmiendas."
+
+msgid "Deletion"
+msgstr "Eliminación"
+
+msgid "Delivering vote... Please wait!"
+msgstr "Entregando el voto... ¡Por favor, espere!"
+
+msgid "Description"
+msgstr "Descripción"
+
+msgid "Deselect all"
+msgstr "Deseleccione todo"
+
+msgid "Design"
+msgstr "Diseño"
+
+msgid "Designates whether this user is in the room."
+msgstr "Indica si el/la usuario/a está en la sala."
+
+msgid "Didn't get an email"
+msgstr "No recibió un correo electrónico"
+
+msgid "Diff version"
+msgstr "Versión de diferencia"
+
+msgid "Disabled (no percents)"
+msgstr "Desactivado (sin porcentajes)"
+
+msgid "Disallow new point of order when list of speakers is closed"
+msgstr ""
+"No permitir nuevas mociones de orden cuando se cierre la lista de oradores."
+
+msgid "Display type"
+msgstr "Tipo de pantalla"
+
+msgid "Distribute overhang time"
+msgstr "Distribuir el tiempo sobrante"
+
+msgid "Divergent:"
+msgstr "Divergente:"
+
+msgid "Do not forget to save your changes!"
+msgstr "¡No olvide guardar sus cambios!"
+
+msgid "Do not show recommendations publicly"
+msgstr "No mostrar recomendaciones públicamente"
+
+msgid "Do you accept?"
+msgstr "¿Acepta?"
+
+msgid "Do you really want to delete this color set?"
+msgstr "¿Desea eliminar esta paleta de colores?"
+
+msgid "Do you really want to discard all your changes?"
+msgstr "¿Realmente quiere descartar todos sus cambios?"
+
+msgid "Do you really want to go ahead?"
+msgstr "¿Realmente quiere seguir adelante?"
+
+msgid "Do you really want to lock this participant out of the meeting?"
+msgstr "¿Desea bloquear a este/a participante de la reunión?"
+
+msgid ""
+"Do you really want to make available this meeting as a public template?"
+msgstr ""
+"¿Realmente quiere hacer disponible esta reunión como una plantilla pública?"
+
+msgid "Do you really want to save your changes?"
+msgstr "¿Realmente quiere guardar sus cambios?"
+
+msgid "Do you really want to stop sharing this meeting as a public template?"
+msgstr ""
+"¿Realmente quiere dejar de compartir esta reunión como una plantilla "
+"pública?"
+
+msgid "Do you really want to undo the lock out of the participant?"
+msgstr "¿Desea revertir el bloqueo de este/a participante?"
+
+msgid "Do you want to update the amendment text? All changes will be lost."
+msgstr ""
+"¿Desea actualizar el texto de la enmienda? Se perderán todos los cambios."
+
+msgid "Does not have notes"
+msgstr "No tiene notas"
+
+msgid "Done"
+msgstr "Hecho"
+
+msgid "Download"
+msgstr "Descarga"
+
+msgid "Download CSV example file"
+msgstr "Descargar  archivo CSV de ejemplo"
+
+msgid "Download folder"
+msgstr "Carpeta de descarga"
+
+msgid "Download the file"
+msgstr "Descargar archivo"
+
+msgid "Drop files into this area OR click here to select files"
+msgstr ""
+"Suelte los archivos en esta área O haga clic aquí para seleccionar los "
+"archivos"
+
+msgid "Duplicate"
+msgstr "Duplicar"
+
+msgid "Duplicate from"
+msgstr "Duplicado de"
+
+msgid "Duplicates"
+msgstr "Duplicados"
+
+msgid "Duration"
+msgstr "Duración"
+
+msgid "Duration in minutes"
+msgstr "Duración en minutos"
+
+msgid "Duration of all requests to speak"
+msgstr "Duración de todas las solicitudes de palabra"
+
+msgid "Duration of requests to speak"
+msgstr "Duración de las solicitudes de palabra"
+
+msgid ""
+"During non-nominal voting, OpenSlides does NOT store the individual user IDs"
+" of voters in connection with the votes cast. Once the data has been "
+"transmitted, voters can no longer track or check their own votes."
+msgstr ""
+"Durante la votación no nominal, OpenSlides NO almacena las identificaciones "
+"individuales de los/as votantes en relación con los votos emitidos. Una vez "
+"transmitidos los datos, los/as votantes ya no pueden rastrear ni comprobar "
+"sus propios votos."
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Edit HTML content"
+msgstr "Editar contenido HTML"
+
+msgid "Edit account"
+msgstr "Editar cuenta"
+
+msgid "Edit comment field"
+msgstr "Editar campo de comentario "
+
+msgid "Edit committee"
+msgstr "Editar comité"
+
+msgid "Edit details"
+msgstr "Editar detalles"
+
+msgid "Edit details for"
+msgstr "Editar detalles para"
+
+msgid "Edit editorial final version"
+msgstr "Editar la versión final de la editorial"
+
+msgid "Edit group"
+msgstr "Editar grupo"
+
+msgid "Edit meeting"
+msgstr "Editar reunión"
+
+msgid "Edit moderation note"
+msgstr "Editar nota de moderación"
+
+msgid "Edit participant"
+msgstr "Editar participante"
+
+msgid "Edit point of order ..."
+msgstr "Editar punto del día"
+
+msgid "Edit projector"
+msgstr "Editar proyector"
+
+msgid "Edit queue"
+msgstr "Editar cola"
+
+msgid "Edit state"
+msgstr "Editar estado"
+
+msgid "Edit tag"
+msgstr "Editar etiqueta"
+
+msgid "Edit the whole motion text"
+msgstr "Editar todo el texto de la moción"
+
+msgid "Edit to enter votes."
+msgstr "Editar para introducir los votos."
+
+msgid "Edit topic"
+msgstr "Editar tema"
+
+msgid "Edit workflow"
+msgstr "Editar flujo de trabajo"
+
+msgid "Editorial final version"
+msgstr "Versión final de la editorial"
+
+msgid "Election"
+msgstr "Elección"
+
+msgid "Election documents"
+msgstr "Documentos electorales"
+
+msgid "Election method"
+msgstr "Método de elección"
+
+msgid "Elections"
+msgstr "Elecciones"
+
+msgid "Elections (PDF settings)"
+msgstr "Elecciones (opciones de PDF)"
+
+msgid "Element"
+msgstr "Elemento"
+
+msgid "Email"
+msgstr "Correo electrónico"
+
+msgid "Email address"
+msgstr "Dirección de correo electrónico"
+
+msgid "Email body"
+msgstr "Texto del correo electrónico"
+
+msgid "Email sent"
+msgstr "Correo electrónico enviado"
+
+msgid "Email settings"
+msgstr "Configuración del correo electrónico"
+
+msgid "Email subject"
+msgstr "Asunto del correo electrónico"
+
+msgid "Empty text field"
+msgstr "Campo de texto vacío"
+
+msgid "Enable SSO via SAML"
+msgstr "Habilitar SSO mediante SAML"
+
+msgid "Enable chat globally"
+msgstr "Habilitar el chat globalmente"
+
+msgid "Enable electronic voting"
+msgstr "Habilitar el voto electrónico"
+
+msgid "Enable forspeech / counter speech"
+msgstr "Activar el discurso a favor y en contra"
+
+msgid "Enable interposed questions"
+msgstr "Habilitar preguntas formuladas"
+
+msgid "Enable numbering for agenda items"
+msgstr "Habilitar la numeración de los puntos del orden del día"
+
+msgid "Enable participant presence view"
+msgstr "Activar la vista de presencia de los participantes"
+
+msgid "Enable point of order"
+msgstr "Habilitar la cuestión de orden"
+
+msgid "Enable point of orders for other participants"
+msgstr "Habilitar puntos del dia para otros participantes"
+
+msgid "Enable public meetings"
+msgstr "Habilitar reuniones públicas"
+
+msgid "Enable specifications and ranking for possible motions"
+msgstr "Habilitar especificaciones y calificacioens para posibles mociones"
+
+msgid "Enable star icon usage by speakers"
+msgstr "Habilitar el uso del icono de estrella por parte de los/as ponentes"
+
+msgid "Enable virtual applause"
+msgstr "Activar el aplauso virtual"
+
+msgid "Enable virtual help desk room"
+msgstr "Activar la sala de ayuda virtual"
+
+msgid "Enable/disable account ..."
+msgstr "Activar/desactivar la cuenta ..."
+
+msgid "Enable/disable accounts"
+msgstr "Activar/desactivar cuentas"
+
+msgid ""
+"Enables for the selected state the possibility for submitters to change the "
+"state of the motion. Other administrative functions are excluded."
+msgstr ""
+"Permite, para el estado seleccionado, que los/as remitentes puedan cambiar "
+"el estado de la moción. Se excluyen otras funciones administrativas."
+
+msgid ""
+"Enables public access to this meeting without login data. Permissions can be"
+" set after activation in the new group 'Public'."
+msgstr ""
+"Permite el acceso público a esta reunión sin datos de inicio de sesión. Los "
+"permisos se pueden configurar tras la activación en el nuevo grupo "
+"\"Público\"."
+
+msgid "Enables the ability to create votings for motions in this state."
+msgstr "Permite crear votaciones para mociones en este estado."
+
+msgid ""
+"Enables the editing of the motion text and reason by submitters in the "
+"selected state after the motion has been created."
+msgstr ""
+"Permite a los/as remitentes editar el texto y el motivo de la moción en el "
+"estado seleccionado después de que se haya creado la moción."
+
+msgid ""
+"Enables the forwarding of amendments in the selected state.\n"
+"\n"
+"Prerequisites:\n"
+"1. Motion forwarding is activated.\n"
+"2. 'Original version with changes' in forwarding dialog must be selected."
+msgstr ""
+"Habilita el envio de enmiendas en el estado seleccionado.\n"
+"\n"
+"Prerrequisitos:\n"
+"1. El envío de mociones está activo.\n"
+"2. \"Versión original con cambios\" en el diálogo de enviar debe estar seleccionada."
+
+msgid ""
+"Enables the forwarding of motions to other meetings within the OpenSlides instance in the selected state.\n"
+"\n"
+"Prerequisites:\n"
+"1. forwarding hierarchy must be set at the organizational level in the committee.\n"
+"2. target meeting must be created.\n"
+"3. user must have group permission for forwarding."
+msgstr ""
+"Puede reenviar mociones a otras reuniones dentro de la misma instancia de OpenSlides.\n"
+"\n"
+"Requisitos adicionales:\n"
+"1. La jerarquía de reenvío debe establecerse a nivel organizativo en el comité.\n"
+"2. Debe existir una reunión de destino.\n"
+"3. El/La usuario/a debe tener permiso de grupo para reenviar."
+
+msgid ""
+"Enables the support function for motions in the selected state. The support "
+"function must be activated under > [Settings] > [Motions] as well as the "
+"corresponding group permission in > [Participants] > [Groups] > [Motions] > "
+"[Can support motions]."
+msgstr ""
+"Habilita la función de soporte para mociones en el estado seleccionado. La "
+"función de soporte debe activarse en > [Opciones] > [Mociones], así como en "
+"los permisos correspondientes del grupo en > [Participantes] > [Grupos] > "
+"[Mociones] > [Puede apoyar mociones]."
+
+msgid ""
+"Enables the visibility of amendments directly in the corresponding main motion. The text of amendments is embedded within the text of the motion.\n"
+"\n"
+"Note: Does not affect the visibility of change recommendations."
+msgstr ""
+"Permite ver las enmiendas directamente en la moción principal correspondiente. El texto de las enmiendas se incluye en el texto de la moción.\n"
+"\n"
+"Nota: No afecta a la visibilidad de las recomendaciones de cambio."
+
+msgid "Encoding of the file"
+msgstr "Codificación del archivo"
+
+msgid "End date"
+msgstr "Fecha de finalización"
+
+msgid "End speech"
+msgstr "Terminar discurso"
+
+msgid "Enforce page breaks"
+msgstr "Aplicar saltos de página"
+
+msgid "Enter"
+msgstr "Introduzca"
+
+msgid "Enter conference room"
+msgstr "Entrar en la sala de conferencias"
+
+msgid "Enter duration in seconds. Choose 0 to disable warning color."
+msgstr ""
+"Introducir la duración en segundos. Seleccione 0 para desactivar el color de"
+" advertencia."
+
+msgid ""
+"Enter number of the next shown speakers. Choose -1 to show all next "
+"speakers."
+msgstr ""
+"Introduzca el número de los/as siguientes oradores/as mostrados. Elija -1 "
+"para mostrar todos los/as siguientes oradores/as."
+
+msgid "Enter participant number"
+msgstr "Introduzca el número de participante"
+
+msgid "Enter the developer mode"
+msgstr "Entrar en el modo de desarrollo"
+
+msgid "Enter your email to send the password reset link"
+msgstr ""
+"Introduzca su correo electrónico para enviar el enlace de restablecimiento "
+"de la contraseña"
+
+msgid "Entitled present users"
+msgstr "Usuarios/as con derecho presentes"
+
+msgid "Entitled to vote"
+msgstr "Con derecho a votar"
+
+msgid "Entitled users"
+msgstr "Usuarios/as con derecho"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Error during PDF creation of agenda item:"
+msgstr "Error durante la creación del PDF del punto del orden del día:"
+
+msgid "Error during PDF creation of election:"
+msgstr "Error durante la creación del PDF de la elección:"
+
+msgid "Error during PDF creation of motion:"
+msgstr "Error durante la creación del PDF de la mocion"
+
+msgid "Error in form field."
+msgstr "Error en el campo de la forma."
+
+msgid "Error talking to autoupdate service"
+msgstr "Error al hablar con el servicio de actualización automática"
+
+msgid "Estimated end"
+msgstr "Final estimado"
+
+msgid "Event location"
+msgstr "Lugar del evento"
+
+msgid "Every admin in every meeting will be able to see this content."
+msgstr ""
+"Todos los administradores podrán ver este contenido en todas las reuniones. "
+
+msgid ""
+"Everyone can see the request of a point of order (instead of managers for "
+"list of speakers only)"
+msgstr ""
+"Todo el mundo puede ver la solicitud de una cuestión de orden (en lugar de "
+"los gestores para la lista de oradores solamente)"
+
+msgid ""
+"Existing accounts can be reused or updated by using: <ul><li>Membership "
+"number <i>(recommended)</i><li>Username<li>Email address AND first name AND "
+"last name"
+msgstr ""
+"Las cuentas existentes podrán ser reutilizadas o actualizadas usando: "
+"<ul><li>número de miembro<i>(recomendado)</i><li>Nombre de "
+"usuario<li>Dirección de correo electrónico Y primer nombre Y apellido"
+
+msgid "Exit conference room"
+msgstr "Salir sala de conferencias"
+
+msgid "Exit fullscreen"
+msgstr "Salir de la pantalla completa"
+
+msgid "Expand all"
+msgstr "Ampliar todo "
+
+msgid "Export"
+msgstr "Exportar"
+
+msgid "Export as CSV"
+msgstr "Exportar como CSV"
+
+msgid "Export as PDF"
+msgstr "Exportar como PDF"
+
+msgid "Export comment"
+msgstr "Exportar comentario"
+
+msgid "Export moderator note as PDF"
+msgstr "Exportar notas del moderador a PDF"
+
+msgid "Export personal note only"
+msgstr "Exportar sólo la nota personal"
+
+msgid "Export selected elections"
+msgstr "Exportar elecciones seleccionadas"
+
+msgid "Export selected motions"
+msgstr "Exportar mociones seleccionadas"
+
+msgid "Extension"
+msgstr "Extensión"
+
+msgid "External"
+msgstr "Externo"
+
+msgid "External ID"
+msgstr "Identificación externa"
+
+msgid "Fallback"
+msgstr "Fallback"
+
+msgid "Favorites"
+msgstr "Favoritos"
+
+msgid "File"
+msgstr "Archivo"
+
+msgid "File is being used"
+msgstr "El archivo está en uso"
+
+msgid "File is used in:"
+msgstr "Archivo en uso en:"
+
+msgid "Filename"
+msgstr "Nombre del archivo"
+
+msgid "Files"
+msgstr "Archivos"
+
+msgid "Filter"
+msgstr "Filtrar"
+
+msgid "Filtered single votes"
+msgstr "Votos individuales filtrados:"
+
+msgid "Final version"
+msgstr "Versión final"
+
+msgid "Finished"
+msgstr "Terminado"
+
+msgid "First speech"
+msgstr "Primer discurso"
+
+msgid "First state"
+msgstr "Primer estado"
+
+msgid "First value must be less or equal than second value."
+msgstr "El primer valor debe ser menor o igual al segundo valor."
+
+msgid "Follow recommendation"
+msgstr "Seguir la recomendación"
+
+msgid "Follow recommendations for all motions"
+msgstr "Seguir las recomendaciones para todas mociones"
+
+msgid "Following users are currently editing this motion:"
+msgstr "Los/as siguientes usuarios/as están editando esta moción:"
+
+msgid "Font bold"
+msgstr "Negrita"
+
+msgid "Font bold italic"
+msgstr "Negrita cursiva"
+
+msgid "Font italic"
+msgstr "Cursiva"
+
+msgid "Font monospace"
+msgstr "Fuente monospace"
+
+msgid "Font regular"
+msgstr "Fuente regular"
+
+msgid "Font size in pt"
+msgstr "Tamaño de letra en pt"
+
+msgid ""
+"For activation:<br>\n"
+"                        1. Assign group permission (define the group that can support motions)<br>\n"
+"                        2. Adjust workflow (define state in which motions can be supported)<br>\n"
+"                        3. Enter minimum number (see next field)"
+msgstr ""
+"Para la activación:<br>\n"
+"1. Asignar permiso de grupo (definir el grupo que puede admitir movimientos)<br>\n"
+"2. Ajustar el flujo de trabajo (definir el estado en el que se pueden admitir movimientos)<br>\n"
+"3. Introducir el número mínimo (véase el campo siguiente)"
+
+msgid ""
+"For large instances this may block the server to the point of unusability"
+msgstr ""
+"En el caso de instancias grandes, esto puede bloquear el servidor hasta el "
+"punto de hacerlo inutilizable"
+
+msgid "Foreground color"
+msgstr "Color de primer plano"
+
+msgid "Forgot Password?"
+msgstr "¿Ha olvidado su contraseña?"
+
+msgid "Formalities"
+msgstr "Formalidades"
+
+msgid "Forspeech"
+msgstr "Pro palabra"
+
+msgid "Forward"
+msgstr "Adelantar"
+
+msgid "Forward attachments"
+msgstr "Enviar adjuntos"
+
+msgid "Forward motions"
+msgstr "Enviar mociones"
+
+msgid "Forward motions to"
+msgstr "Adelantar las mociones a"
+
+msgid "Forwarded motion deleted"
+msgstr "Moción transmitida eliminado"
+
+msgid "Forwarded to {}"
+msgstr "Reenviado a {}"
+
+msgid "Forwarding"
+msgstr "Reenvío"
+
+msgid "Forwarding created"
+msgstr "Reenvío creado"
+
+msgid "Forwarding of motion"
+msgstr "Avance del movimiento"
+
+msgid "From"
+msgstr "De"
+
+msgid "Front page title"
+msgstr "Título de la página principal"
+
+msgid "Full name"
+msgstr "Nombre completo"
+
+msgid "Fullscreen"
+msgstr "Pantalla completa"
+
+msgid "Game draw!"
+msgstr "¡Empate!"
+
+msgid "Gender"
+msgstr "Género"
+
+msgid "Genders"
+msgstr "Géneros"
+
+msgid "General"
+msgstr "General"
+
+msgid "General abstain"
+msgstr "Abstención general"
+
+msgid "General approval"
+msgstr "Aprobación general"
+
+msgid "General rejection"
+msgstr "Rechazo general"
+
+msgid "Generate new color"
+msgstr "Generar un nuevo color"
+
+msgid "Generate new passwords"
+msgstr "Genere contraseñas nuevas"
+
+msgid "Generate password"
+msgstr "Genere contraseña"
+
+msgid "Give applause"
+msgstr "Aplaudir"
+
+msgid "Given name"
+msgstr "Nombre"
+
+msgid "Global headbar color"
+msgstr "Color de la barra del encabezado general"
+
+msgid "Go to line"
+msgstr "Ir a la línea"
+
+msgid "Got an email"
+msgstr "Email recibido"
+
+msgid "Group"
+msgstr "Grupo"
+
+msgid "Group name"
+msgstr "Nombre de grupo"
+
+msgid "Group not found. Account added to the group “Default”."
+msgstr "Grupo no encontrado. Cuenta añadida al grupo \"Predeterminado\"."
+
+msgid "Group not found. Account already belongs to another group."
+msgstr "Grupo no encontrado. La cuenta ya pertenece a otro grupo."
+
+msgid "Groups"
+msgstr "Grupos"
+
+msgid "Groups changed in meeting {}"
+msgstr "Grupos cambiados en la reunión {}"
+
+msgid "Groups changed in multiple meetings"
+msgstr "Cambio de grupos en varias reuniones"
+
+msgid "Groups with read permissions"
+msgstr "Grupos con permisos de lectura"
+
+msgid "Groups with write permissions"
+msgstr "Grupos con permisos de escritura"
+
+msgid "Has SSO identification"
+msgstr "Tiene identificación SSO"
+
+msgid "Has a home committee"
+msgstr "Tiene un comité local"
+
+msgid "Has a membership number"
+msgstr "Tiene un número de socio"
+
+msgid "Has amendments"
+msgstr "Tiene enmiendas"
+
+msgid "Has an email address"
+msgstr "Tiene una dirección de correo electrónico"
+
+msgid "Has changed vote weight"
+msgstr "Ha cambiado la ponderación del voto"
+
+msgid "Has email"
+msgstr "Tiene un email"
+
+msgid "Has forwardings"
+msgstr "Tiene reenvíos"
+
+msgid "Has identical motions"
+msgstr "Tiene mociones idénticas"
+
+msgid "Has logged in"
+msgstr "Ha iniciado sesión"
+
+msgid "Has no SSO identification"
+msgstr "No tiene identificación SSO"
+
+msgid "Has no email address"
+msgstr "No tiene dirección de correo electrónico"
+
+msgid "Has no home committee"
+msgstr "No tiene comité local"
+
+msgid "Has no identical motions"
+msgstr "No tiene mociones idénticas"
+
+msgid "Has no membership number"
+msgstr "No tiene número de socio"
+
+msgid "Has no speakers"
+msgstr "No hay solicitudes de palabra"
+
+msgid "Has not logged in yet"
+msgstr "Aún no ha iniciado sesión"
+
+msgid "Has not spoken"
+msgstr "No ha hablado"
+
+msgid "Has not voted"
+msgstr "No ha votado"
+
+msgid "Has notes"
+msgstr "Tiene notas"
+
+msgid "Has speakers"
+msgstr "Hay solicitudes de palabra"
+
+msgid "Has spoken"
+msgstr "Ha hablado"
+
+msgid "Has unchanged vote weight"
+msgstr "No ha cambiado la ponderación de voto"
+
+msgid "Has voted"
+msgstr "Ha votado"
+
+msgid "Header"
+msgstr "Cabecera"
+
+msgid "Header and footer"
+msgstr "Cabecera y pie de página"
+
+msgid "Header background color"
+msgstr "Color de fondo de la cabecera"
+
+msgid "Header font color"
+msgstr "Color de la fuente de la cabecera"
+
+msgid "Heading"
+msgstr "Cabecera"
+
+msgid "Headings"
+msgstr "Titulares"
+
+msgid "Headline color"
+msgstr "Color del titular"
+
+msgid "Help desk"
+msgstr "Servicio de asistencia"
+
+msgid "Help text for access data and welcome PDF"
+msgstr "Texto de ayuda para acceder a datos y PDF de bienvenida"
+
+msgid "Hidden item"
+msgstr "Elemento oculto"
+
+msgid "Hide"
+msgstr "Ocultar"
+
+msgid "Hide main menu"
+msgstr "Ocultar menú principal"
+
+msgid "Hide more text"
+msgstr "Ocultar más texto"
+
+msgid "Hide note on number of multiple contributions"
+msgstr "Ocultar nota sobre el número de contribuciones múltiples"
+
+msgid "Hide password"
+msgstr "Ocultar contraseña"
+
+msgid "Highest applause amount"
+msgstr "Mayor cantidad de aplausos"
+
+msgid "Hint on voting"
+msgstr "Nota sobre el voto"
+
+msgid "History"
+msgstr "Historial"
+
+msgid "Home"
+msgstr "Inicio"
+
+msgid "Home committee"
+msgstr "Comité local"
+
+msgid "How to create new amendments"
+msgstr "Cómo crear nuevas enmiendas"
+
+msgid "I know the risk"
+msgstr "Conozco el riesgo"
+
+msgid ""
+"IMPORTANT: The sender address (noreply@openslides.com) is defined in the OpenSlides server settings and cannot be changed here.\n"
+"                            To receive replies you have to enter a reply address in the next field. Please test the email dispatch in case of changes!"
+msgstr ""
+"IMPORTANTE: La dirección del remitente (noreply@openslides.com) se define en la configuración del servidor OpenSlides y no se puede cambiar aquí.\n"
+"Para recibir respuestas, debe introducir una dirección de respuesta en el siguiente campo. ¡Compruebe el envío de correos electrónicos en caso de cambios!"
+
+msgid "Identical motions"
+msgstr "Mociones idénticas"
+
+msgid "Identical with"
+msgstr "idéntico a"
+
+msgid "Identifier"
+msgstr "Identificador"
+
+msgid "If deactivated it is displayed below the title."
+msgstr "Si se desactiva se mostrará bajo el título."
+
+msgid "If empty, everyone can access."
+msgstr "Si está vacío todo el mundo puede acceder."
+
+msgid "If the value is set to 0 the time counts up as stopwatch."
+msgstr ""
+"Si el valor se establece en 0, el tiempo se cuenta como un cronómetro."
+
+msgid ""
+"If your email address exists in our database, you will receive a password "
+"reset email."
+msgstr ""
+"Si su dirección de correo electrónico se encuentra en nuestra base de datos "
+"recibirá un email para reestablecer su contraseña."
+
+msgid "Image description"
+msgstr "Descripción de la imagen"
+
+msgid "Import"
+msgstr "Importar"
+
+msgid "Import accounts"
+msgstr "Importar cuentas"
+
+msgid "Import committees"
+msgstr "Importar comités"
+
+msgid "Import data needs to have the JSON format"
+msgstr "Los datos de importación deben tener el formato JSON"
+
+msgid "Import meeting"
+msgstr "Importar reunión"
+
+msgid "Import participants"
+msgstr "Importar participantes"
+
+msgid "Import successful"
+msgstr "Importación con éxito"
+
+msgid "Import successful with some warnings"
+msgstr "Importación exitosa con algunas advertencias"
+
+msgid "Import topics"
+msgstr "Importar temas"
+
+msgid "Import workflows"
+msgstr "Importar los flujos de trabajo"
+
+msgid "Important: New groups are not created."
+msgstr "Importante: No se crean nuevos grupos."
+
+msgid "In motion list, motion detail and PDF."
+msgstr "En la lista de mociones, el detalle de la moción y el PDF."
+
+msgid "In progress, please wait ..."
+msgstr "En curso, por favor espere ..."
+
+msgid "In the election process"
+msgstr "En el proceso electoral"
+
+msgid "Inactive"
+msgstr "inactivo"
+
+msgid "Inconsistent data."
+msgstr "Datos inconsistentes."
+
+msgid "Inconsistent data. Please delete this change recommendation."
+msgstr "Datos incoherentes. Por favor, elimine esta recomendación de cambio."
+
+msgid "Information"
+msgstr "Información"
+
+msgid "Initial password"
+msgstr "Contraseña inicial"
+
+msgid "Inline"
+msgstr "En línea"
+
+msgid "Insert after"
+msgstr "Insertar después de"
+
+msgid "Insert before"
+msgstr "Insertar antes"
+
+msgid "Insert behind"
+msgstr "Insertar detrás"
+
+msgid "Insert topics here"
+msgstr "Inserte los temas aquí"
+
+msgid "Insert/Edit Link"
+msgstr "Insertar/Editar enlace"
+
+msgid "Insert/edit image"
+msgstr "Insertar/Editar imagen"
+
+msgid "Insert/edit link"
+msgstr "Insertar/Editar enlace"
+
+msgid "Insertion"
+msgstr "Inserción"
+
+msgid "Insufficient material! It's a draw!"
+msgstr "¡Material insuficiente! ¡Empate!"
+
+msgid "Internal"
+msgstr "Interno"
+
+msgid "Internal item"
+msgstr "Elemento interno"
+
+msgid "Internal login"
+msgstr "Inicio de sesión interno"
+
+msgid "Interposed question"
+msgstr "Pregunta formulada"
+
+msgid "Intervention"
+msgstr "Intervención"
+
+msgid "Intervention speaking time in seconds"
+msgstr "Tiempo de intervención en segundos"
+
+msgid "Invalid line number"
+msgstr "Número de línea inválido"
+
+msgid "Invalid votes"
+msgstr "Votos inválidos"
+
+msgid "Invite to conference room"
+msgstr "Invitar a la sala de conferencias"
+
+msgid "Is a committee"
+msgstr "Es un comité"
+
+msgid "Is a natural person"
+msgstr "Es una persona física"
+
+msgid "Is a template"
+msgstr "Es una plantilla"
+
+msgid "Is active"
+msgstr "Está activo"
+
+msgid ""
+"Is allowed to add himself/herself to the list of speakers.\n"
+"\n"
+"Note:\n"
+"Optional combination of requests to speak with presence status is possible. ( > [Settings] > [List of speakers] > [General] )"
+msgstr ""
+"Se le permite añadirse a la lista de oradores.\n"
+"\n"
+"Nota:\n"
+"Es posible combinar opcionalmente las solicitudes para hablar con el estado de presencia. ( > [Configuración] > [Lista de oradores] > [General] )"
+
+msgid "Is already projected"
+msgstr "Ya está proyectado"
+
+msgid "Is amendment"
+msgstr "Es enmienda"
+
+msgid "Is archived"
+msgstr "Está archivado"
+
+msgid "Is being projected"
+msgstr "Siendo proyectado"
+
+msgid "Is candidate"
+msgstr "Es candidato"
+
+msgid "Is closed"
+msgstr "Está cerrado"
+
+msgid "Is committee admin"
+msgstr "Es administrador del comité"
+
+msgid "Is external"
+msgstr "Es externo"
+
+msgid "Is favorite"
+msgstr "Está favorito"
+
+msgid "Is in active meetings"
+msgstr "Está en reuniones activas"
+
+msgid "Is in archived meetings"
+msgstr "Está en una reunión activa"
+
+msgid "Is locked out"
+msgstr "Está bloqueado"
+
+msgid "Is manager"
+msgstr "Es gerente"
+
+msgid "Is no amendment and has no amendments"
+msgstr "No es una enmienda y no tiene enmiendas"
+
+msgid "Is no natural person"
+msgstr "No es una persona física"
+
+msgid "Is not a committee"
+msgstr "No es un comité"
+
+msgid "Is not a template"
+msgstr "No es una plantilla"
+
+msgid "Is not active"
+msgstr "No está activo"
+
+msgid "Is not an amendment"
+msgstr "No es una enmienda"
+
+msgid "Is not archived"
+msgstr "No está archivado"
+
+msgid "Is not external"
+msgstr "No es externo"
+
+msgid "Is not favorite"
+msgstr "No está favorito"
+
+msgid "Is not in active meetings"
+msgstr "No está en reuniones activas"
+
+msgid "Is not in archived meetings"
+msgstr "No está en reuniones archivadas"
+
+msgid "Is not present"
+msgstr "No está presente"
+
+msgid "Is not public"
+msgstr "No es público"
+
+msgid "Is present"
+msgstr "Está presente"
+
+msgid "Is public"
+msgstr "Es público"
+
+msgid "Is speaker"
+msgstr "Es orador"
+
+msgid "Is speaking"
+msgstr "Está hablando"
+
+msgid "Is submitter"
+msgstr "Es remitente"
+
+msgid ""
+"It is not allowed to delete countdowns used for list of speakers or polls"
+msgstr ""
+"No se permite borrar las cuentas atrás utilizadas para la lista de oradores "
+"o las encuestas"
+
+msgid ""
+"It is not allowed to set the permisson 'Can manage participants' to a locked"
+" out user. Please unset the lockout state before adding a group with this "
+"permission."
+msgstr ""
+"No está permitido establecer el permiso \"Puede gestionar participantes\" a "
+"un/a usuario/a bloqueado. Desactive el estado de bloqueo antes de añadir un "
+"grupo con este permiso."
+
+msgid "It's a draw!"
+msgstr "¡Empate!"
+
+msgid "It's your opponent's turn"
+msgstr "Es el turno de su oponente"
+
+msgid "It's your turn!"
+msgstr "Es su turno"
+
+msgid "Italic"
+msgstr "Cursiva"
+
+msgid "Item"
+msgstr "Elemento"
+
+msgid "Item number"
+msgstr "Número del tema"
+
+msgid "Items"
+msgstr "Elementos"
+
+msgid "Jitsi domain"
+msgstr "Dominio de Jitsi"
+
+msgid "Jitsi room name"
+msgstr "Nombre de la sala Jitsi"
+
+msgid "Jitsi room password"
+msgstr "Contraseña de la sala Jitsi"
+
+msgid "Justify"
+msgstr "Justificar"
+
+msgid "Keep each item in a single line."
+msgstr "Mantenga cada elemento en una sola línea."
+
+msgid "Label color"
+msgstr "Color de la etiqueta"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Last email sent"
+msgstr "Último correo electrónico enviado"
+
+msgid "Last login"
+msgstr "Último inicio de sesión"
+
+msgid "Last modified"
+msgstr "Última modificación"
+
+msgid "Last speakers"
+msgstr "Últimos oradores"
+
+msgid "Leave"
+msgstr "Salir"
+
+msgid "Leave blank to automatically generate the password."
+msgstr "Dejar en blanco para generar automáticamente la contraseña."
+
+msgid "Leave blank to automatically generate the username."
+msgstr "Dejar en blanco para generar automáticamente el nombre de usuario."
+
+msgid "Left"
+msgstr "Se ha ido"
+
+msgid "Legal notice"
+msgstr "Aviso legal"
+
+msgid "Less"
+msgstr "Menos"
+
+msgid "Level indicator"
+msgstr "Indicador de nivel"
+
+msgid "Light mode"
+msgstr "Modo luminoso"
+
+msgid ""
+"Limit editor formatting options for users WITH motion manage permission"
+msgstr ""
+"Limitar las opciones de formato del editor para los/as usuarios/as CON "
+"permiso de gestión de movimiento."
+
+msgid ""
+"Limit editor formatting options for users WITHOUT motion manage permission"
+msgstr ""
+"Limitar las opciones de formato del editor para los/as usuarios/as SIN "
+"permiso de gestión de movimiento."
+
+msgid "Limit of active accounts"
+msgstr "Límite de cuentas activas"
+
+msgid "Limit of active meetings"
+msgstr "Límite de reuniones activas"
+
+msgid "Line"
+msgstr "Línea"
+
+msgid "Line length"
+msgstr "Longitud de línea"
+
+msgid "Line numbering"
+msgstr "Numeración de línea"
+
+msgid "Line spacing"
+msgstr "Espacio entre líneas"
+
+msgid "List of amendments: "
+msgstr "Lista de enmiendas:"
+
+msgid "List of electronic votes"
+msgstr "Lista de votos electrónicos"
+
+msgid "List of participants"
+msgstr "Lista de participantes"
+
+msgid "List of participants (PDF)"
+msgstr "Lista de participantes (PDF)"
+
+msgid "List of speakers"
+msgstr "Lista de oradores"
+
+msgid "List of speakers as overlay"
+msgstr "Sobreponer lista de oradores"
+
+msgid "List of speakers is initially closed"
+msgstr "La lista de oradores está inicialmente cerrada"
+
+msgid "List view"
+msgstr "Vista de la lista"
+
+msgid "Lists of speakers"
+msgstr "Lista de oradores"
+
+msgid "Live conference"
+msgstr "Conferencia en directo"
+
+msgid "Live voting enabled"
+msgstr "Votación en vivo habilitada"
+
+msgid "Livestream"
+msgstr "Livestream"
+
+msgid "Livestream URL"
+msgstr "URL de la transmisión en vivo"
+
+msgid "Livestream poster image"
+msgstr "Imagen del póster de la retransmisión en directo"
+
+msgid "Livestream poster image url"
+msgstr "Url de la imagen del poster de la transmisión en vivo"
+
+msgid "Loading data. Please wait ..."
+msgstr "Cargando datos. Por favor, espere..."
+
+msgid "Lock out user from this meeting."
+msgstr "Bloquear usuario/a de esta reunion."
+
+msgid "Locked out"
+msgstr "Bloqueado"
+
+msgid "Logged-in users"
+msgstr "Usuarios/as conectados/as"
+
+msgid "Login"
+msgstr "Login"
+
+msgid "Login anyway"
+msgstr "Entrar de todos modos"
+
+msgid "Login button text"
+msgstr "Texto del botón de inicio de sesión"
+
+msgid "Logout"
+msgstr "Cerrar sesión"
+
+msgid "Lowest applause amount"
+msgstr "Menor cantidad de aplausos"
+
+msgid "Main motion and line number"
+msgstr "Moción principal y número de línea"
+
+msgid "Main speaker"
+msgstr "Orador principal"
+
+msgid ""
+"Make background color from meta information box on the projector transparent"
+msgstr ""
+"Hacer transparente el color de fondo del cuadro de información meta del "
+"proyector."
+
+msgid "Mandates switched sucessfully!"
+msgstr "¡Los mandatos se han cambiado correctamente!"
+
+msgid "Mark as personal favorite"
+msgstr "Marcar como favorito personal"
+
+msgid "Max votes cannot be greater than options."
+msgstr ""
+"El número máximo de votos no puede ser mayor que el número de opciones."
+
+msgid "Max votes per option cannot be greater than max votes."
+msgstr ""
+"El número máximo de votos por opción no puede ser superior al número máximo "
+"de votos."
+
+msgid "Maximum amount of votes"
+msgstr "Cantidad máxima de votos"
+
+msgid "Maximum amount of votes per option"
+msgstr "Cantidad máxima de votos por opción"
+
+msgid "Maximum number of columns in motion block projection"
+msgstr "Número máximo de columnas en la proyección del bloque de moción"
+
+msgid "Maximum number of columns in single votes projection"
+msgstr "Número máximo de columnas en la proyección de votos individuales"
+
+msgid "Media access is denied"
+msgstr "Acceso a los medios de comunicación rechazado"
+
+msgid "Media file"
+msgstr "Archivo multimedia"
+
+msgid "Meeting"
+msgstr "Reunión"
+
+msgid "Meeting administrator"
+msgstr "Administrador de la reunión"
+
+msgid "Meeting date"
+msgstr "Fecha de reunión"
+
+msgid "Meeting information"
+msgstr "Información de la reunión"
+
+msgid "Meeting is closed"
+msgstr "La reunión está cerrada"
+
+msgid "Meeting not found"
+msgstr "Reunión no encontrada"
+
+msgid "Meeting specific information"
+msgstr "Información específica de la reunión"
+
+msgid "Meeting template"
+msgstr "Plantilla de la reunión"
+
+msgid ""
+"Meeting templates and the data they contain are publicly viewable by all "
+"committee administrators."
+msgstr ""
+"Las plantillas de reuniones y los datos que contienen pueden ser vistos "
+"públicamente por todos los administradores de la comisión."
+
+msgid "Meeting title"
+msgstr "Título de la reunión"
+
+msgid "Meetings"
+msgstr "Reuniones"
+
+msgid "Meetings affected:"
+msgstr "Reuniones afectadas:"
+
+msgid "Meetings selected"
+msgstr "Reuniones seleccionadas"
+
+msgid "Membership number"
+msgstr "Número de miembro"
+
+msgid "Merge"
+msgstr "Fusionar"
+
+msgid "Merge accounts"
+msgstr "Fusionar cuentas"
+
+msgid "Message"
+msgstr "Mensaje"
+
+msgid "Messages"
+msgstr "Mensajes"
+
+msgid "Meta information"
+msgstr "Información meta"
+
+msgid "Metadata of Identity Provider (IdP)"
+msgstr "Metadatos del proveedor de identidad (PdI)"
+
+msgid "Metadata of Service Provider (SP)"
+msgstr "Metadatos del proveedor de servicio (PS)"
+
+msgid "Min votes cannot be greater than max votes."
+msgstr "Los votos mínimos no pueden ser mayores que los votos máximos."
+
+msgid "Minimal required version"
+msgstr "Versión mínima requerida"
+
+msgid "Minimize"
+msgstr "Minimizar"
+
+msgid "Minimum amount of votes"
+msgstr "Cantidad mínima de votos"
+
+msgid "Minimum number of digits for motion identifier"
+msgstr "Número mínimo de dígitos para el identificador de movimiento"
+
+msgid "Moderation note"
+msgstr "Nota de moderación"
+
+msgid "Moderation-Note"
+msgstr "Nota de Moderación"
+
+msgid "Modify design"
+msgstr "Modificar diseño"
+
+msgid "Module"
+msgstr "Módulo"
+
+msgid "More"
+msgstr "más"
+
+msgid "Motion"
+msgstr "Moción"
+
+msgid "Motion block"
+msgstr "Bloque de mociones"
+
+msgid "Motion block changed"
+msgstr "Bloque de moción cambiado"
+
+msgid "Motion block removed"
+msgstr "Bloque de moción eliminado"
+
+msgid "Motion block set to {}"
+msgstr "Bloque de moción establecido en {}"
+
+msgid "Motion blocks"
+msgstr "Bloques de mociones"
+
+msgid "Motion change recommendation created"
+msgstr "Se ha creado la recomendación de cambio de la moción"
+
+msgid "Motion change recommendation deleted"
+msgstr "Se ha eliminado la recomendación de cambio de la moción"
+
+msgid "Motion change recommendation updated"
+msgstr "Se ha actualizado la recomendación de cambio de la moción"
+
+msgid "Motion changed"
+msgstr "Moción cambiada"
+
+msgid "Motion created"
+msgstr "Moción creada"
+
+msgid "Motion created (forwarded)"
+msgstr "Moción creada (transmitida)"
+
+msgid "Motion deleted"
+msgstr "Moción eliminada"
+
+msgid "Motion editor"
+msgstr "Editor de moción"
+
+msgid "Motion editors"
+msgstr "Editores de mociones"
+
+msgid "Motion forwarded to"
+msgstr "Moción remitida a"
+
+msgid "Motion forwarding"
+msgstr "Reenvío de la moción"
+
+msgid "Motion identifier"
+msgstr "Identificador de mociones"
+
+msgid "Motion preamble"
+msgstr "Preámbulo de moción"
+
+msgid "Motion updated"
+msgstr "Moción actualizada"
+
+msgid "Motion version"
+msgstr "Versión de la moción"
+
+msgid "Motion votes"
+msgstr "Votos de moción"
+
+msgid "Motions"
+msgstr "Mociones"
+
+msgid "Motions (PDF settings)"
+msgstr "Mociones (Configuración PDF)"
+
+msgid "Motions are in process. Please wait ..."
+msgstr "Las mociones están en proceso. Por favor, espere..."
+
+msgid "Move"
+msgstr "mover"
+
+msgid "Move in call list"
+msgstr "Pasar a la lista de llamadas"
+
+msgid "Move into directory"
+msgstr "Mover al directorio"
+
+msgid "Move selected items ..."
+msgstr "Mover los asuntos seleccionados ..."
+
+msgid "Move to agenda item"
+msgstr "Pasar al punto del orden del día"
+
+msgid "Multiple users found for same username!"
+msgstr ""
+"Se han encontrado varios/as usuarios/as con el mismo nombre de usuario."
+
+msgid "Multiple users with same credentials!"
+msgstr "Múltiples usuarios/as con las mismas credenciales!"
+
+msgid "Multiselect"
+msgstr "Multiselección"
+
+msgid "Must be unique"
+msgstr "Debe ser único"
+
+msgid "My account"
+msgstr "Mi cuenta"
+
+msgid "My meetings"
+msgstr "Mis reuniones"
+
+msgid "My profile"
+msgstr "Mi perfil"
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Name of recommender"
+msgstr "Nombre del recomendador"
+
+msgid "Name of the new category"
+msgstr "Nombre de la nueva categoría"
+
+msgid "Natural person"
+msgstr "Persona natural"
+
+msgid "Navigate to account page from "
+msgstr "Ir a la página de la cuenta desde "
+
+msgid "Navigate to committee detail view from "
+msgstr "Ir a la vista de detalles del comité desde "
+
+msgid "Navigate to meeting "
+msgstr "Ir a la reunión"
+
+msgid "Navigate to motion"
+msgstr "Ir a la moción"
+
+msgid "Navigate to participant page from "
+msgstr "Ir a la página de participantes desde "
+
+msgid "Navigate to the folder"
+msgstr "Ir a la carpeta"
+
+msgid "Negative votes are not allowed."
+msgstr "Los votos negativos no están permitidos."
+
+msgid "Never"
+msgstr "Nunca"
+
+msgid "New account"
+msgstr "Nueva cuenta"
+
+msgid "New amendment"
+msgstr "Nueva enmienda"
+
+msgid "New and old passwords are identical!"
+msgstr "¡La contraseña nueva y la antigua son idénticas!"
+
+msgid "New ballot"
+msgstr "Nueva papeleta"
+
+msgid "New category"
+msgstr "Nueva categoría"
+
+msgid "New change recommendation"
+msgstr "Nueva recomendación de cambio"
+
+msgid "New chat group"
+msgstr "Nuevo chat grupal"
+
+msgid "New comment field"
+msgstr "Nuevo campo de comentario"
+
+msgid "New committee"
+msgstr "Nuevo comité"
+
+msgid "New design"
+msgstr "Nuevo diseño"
+
+msgid "New directory"
+msgstr "Nuevo directorio"
+
+msgid "New election"
+msgstr "Nueva elección"
+
+msgid "New file"
+msgstr "Nuevo archivo"
+
+msgid "New file name"
+msgstr "Nuevo nombre de archivo"
+
+msgid "New folder"
+msgstr "Nueva carpeta"
+
+msgid "New gender"
+msgstr "Nuevo género"
+
+msgid "New group"
+msgstr "Nuevo grupo"
+
+msgid "New meeting"
+msgstr "Nueva reunión"
+
+msgid "New motion"
+msgstr "Nueva moción"
+
+msgid "New motion block"
+msgstr "Nuevo bloque de mociones"
+
+msgid "New option"
+msgstr "Nueva opción"
+
+msgid "New participant"
+msgstr "Nuevo participante"
+
+msgid "New password"
+msgstr "Nueva contraseña"
+
+msgid "New poll"
+msgstr "Nueva encuesta"
+
+msgid "New projector"
+msgstr "Nuevo proyector"
+
+msgid "New state"
+msgstr "Nuevo estado"
+
+msgid "New tag"
+msgstr "Nueva etiqueta"
+
+msgid "New topic"
+msgstr "Tema nuevo"
+
+msgid "New vote"
+msgstr "Nueva votación"
+
+msgid "New window"
+msgstr "Nueva ventana"
+
+msgid "New workflow"
+msgstr "Nuevo flujo de trabajo"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "Next page"
+msgstr "Siguiente página"
+
+msgid "Next states"
+msgstr "Nuevos estados"
+
+msgid "No"
+msgstr "No"
+
+msgid "No admin role"
+msgstr "Sin rol de administrador"
+
+msgid "No category"
+msgstr "Sin categoría"
+
+msgid "No changes at the text."
+msgstr "Sin cambios en el texto."
+
+msgid "No chat groups available"
+msgstr "No hay grupos de chat disponibles"
+
+msgid "No comment"
+msgstr "Sin comentarios"
+
+msgid "No committee admin"
+msgstr "Comité sin administrador"
+
+msgid "No data"
+msgstr "Sin datos"
+
+msgid "No data available"
+msgstr "Datos no disponibles"
+
+msgid "No delegation of vote"
+msgstr "Sin delegación de voto"
+
+msgid "No emails were send."
+msgstr "No se enviaron emails."
+
+msgid "No encryption"
+msgstr "Sin encriptación"
+
+msgid "No forwardings"
+msgstr "No tiene reenvíos"
+
+msgid "No group name has been entered."
+msgstr "No se ha introducido ningún nombre de grupo."
+
+msgid "No groups selected"
+msgstr "No hay grupos seleccionados"
+
+msgid "No items selected"
+msgstr "No hay asuntos seleccionados"
+
+msgid "No meeting selected"
+msgstr "No hay reuniones seleccionadas"
+
+msgid "No meetings available"
+msgstr "No hay reuniones disponibles"
+
+msgid "No meetings have been selected."
+msgstr "No se ha seleccionado ninguna reunión."
+
+msgid "No one has voted for this poll"
+msgstr "Nadie ha votado en esta encuesta"
+
+msgid "No options found"
+msgstr "No se han encontrado opciones"
+
+msgid "No per candidate"
+msgstr "No por candidato"
+
+msgid "No personal note"
+msgstr "Ninguna nota personal"
+
+msgid "No results found"
+msgstr "No se encontraron resultados"
+
+msgid "No results yet"
+msgstr "Sin resultados por ahora"
+
+msgid "No results yet."
+msgstr "Todavía no hay resultados."
+
+msgid "No structure level"
+msgstr "Sin nivel de estructura"
+
+msgid "No verbose name is defined"
+msgstr "No se ha definido ningún nombre verbose"
+
+msgid "No."
+msgstr "No."
+
+msgid "Nomination list"
+msgstr "Lista de participantes"
+
+msgid "None"
+msgstr "Ninguno"
+
+msgid "None of the selected motions can be forwarded."
+msgstr "Ninguna de las mociones seleccionadas puede ser enviada."
+
+msgid "Normal (http/2)"
+msgstr "Normal (http/2)"
+
+msgid "Not found"
+msgstr "No se ha encontrado"
+
+msgid "Not locked out"
+msgstr "No bloqueado"
+
+msgid "Not present"
+msgstr "No presente"
+
+msgid "Note on secret voting"
+msgstr "Nota sobre el voto secreto"
+
+msgid ""
+"Note, that the default password will be changed to the new generated one."
+msgstr ""
+"Tenga en cuenta que la contraseña predeterminada se cambiará por la nueva "
+"generada."
+
+msgid "Note: Amendments cannot be forwarded without their parent motion."
+msgstr "Nota: Las enmiendas no pueden remitirse sin su moción principal."
+
+msgid "Note: Amendments will not be forwarded."
+msgstr "Nota: Las enmiendas no serán enviadas."
+
+msgid ""
+"Note: The public access setting is deactivated for the organization. Please "
+"contact your admins or hosting providers to activate the setting."
+msgstr ""
+"Nota: La configuración de acceso público está desactivada para la "
+"organización. Ponte en contacto con tus administradores o proveedores de "
+"alojamiento para activar la configuración."
+
+msgid ""
+"Note: Your own password was not changed. Please use the password change "
+"dialog instead."
+msgstr ""
+"Nota: Su propia contraseña no fue cambiada. Por favor, utilice el diálogo de"
+" cambio de contraseña en su lugar."
+
+msgid "Notes"
+msgstr "Notas"
+
+msgid "Notes and Comments"
+msgstr "Notas y comentarios"
+
+msgid "Number"
+msgstr "Número"
+
+msgid "Number candidates"
+msgstr "Numerar a los candidatos"
+
+msgid "Number motions"
+msgstr "Numerar a las mociones"
+
+msgid "Number of (minimum) required supporters for a motion"
+msgstr "Número mínimo de apoyos requeridos para una moción"
+
+msgid "Number of all delegates"
+msgstr "Cantidad de todos delegados"
+
+msgid "Number of all participants"
+msgstr "Cantidad de todos los participantes"
+
+msgid "Number of all requests to speak"
+msgstr "Número de todas las solicitudes de palabra"
+
+msgid "Number of ballot papers"
+msgstr "Cantidad de papeletas de voto"
+
+msgid "Number of candidates"
+msgstr "Número de candidatos"
+
+msgid "Number of last speakers to be shown on the projector"
+msgstr "Número de los últimos oradores que se muestran en el proyector"
+
+msgid "Number of motions"
+msgstr "Número de mociones"
+
+msgid ""
+"Number of next speakers automatically connecting to the live conference"
+msgstr ""
+"Número de próximos/as oradores/as que se conectan automáticamente a la "
+"conferencia en directo"
+
+msgid "Number of open requests to speak"
+msgstr "Número de solicitudes abiertas para intervenir"
+
+msgid "Number of participants"
+msgstr "Número de participantes"
+
+msgid "Number of persons to be elected"
+msgstr "Cantidad de personas que se elegirán"
+
+msgid "Number of requests to speak"
+msgstr "Número de las solicitudes de palabra"
+
+msgid "Number of the next speakers to be shown on the projector"
+msgstr "Número de los siguientes oradores que se mostrarán en el proyector"
+
+msgid "Number set"
+msgstr "El número fue establecido"
+
+msgid "Numbered list"
+msgstr "Lista numerada"
+
+msgid "Numbered per category"
+msgstr "Numerado por categoría."
+
+msgid "Numbering"
+msgstr "Numeración"
+
+msgid "Numbering and sorting"
+msgstr "Numerar y ordenar"
+
+msgid "Numbering prefix for agenda items"
+msgstr "Prefijo para la numeración de los puntos del orden del día"
+
+msgid "Numeral system for agenda items"
+msgstr "Sistema numérico para los puntos del orden del día"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "OR"
+msgstr "O"
+
+msgid "Off"
+msgstr "Apagado"
+
+msgid "Offline mode"
+msgstr "Modo sin conexión"
+
+msgid "Ok"
+msgstr "Ok"
+
+msgid "Old account of"
+msgstr "Cuenta antigua de"
+
+msgid "Old password"
+msgstr "Contraseña antigua"
+
+msgid "On"
+msgstr "Encendido"
+
+msgid "One email was send sucessfully."
+msgstr "Se ha enviado correctamente un correo electrónico."
+
+msgid "Only available for nominal voting"
+msgstr "Solo disponible para votación nominal"
+
+msgid "Only for committee admins"
+msgstr "Solo para administradores del comité"
+
+msgid "Only for internal notes."
+msgstr "Sólo para notas internas."
+
+msgid "Only for nominal votes."
+msgstr "Solo para votos nominales"
+
+msgid "Only groups and participant number are switched."
+msgstr "Solo se cambian los grupos y el número de participantes."
+
+msgid "Only main agenda items"
+msgstr "Sólo los puntos principales"
+
+msgid "Only present participants can be added to the list of speakers"
+msgstr ""
+"Sólo los participantes presentes pueden añadirse a la lista de oradores"
+
+msgid "Only time"
+msgstr "Solo tiempo"
+
+msgid "Only traffic light"
+msgstr "Sólo semáforo"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Open Jitsi in new tab"
+msgstr "Abre Jitsi en nueva ficha"
+
+msgid "Open a meeting to play \"Connect 4\""
+msgstr "Abrir una reunion para jugar a \"Conecta 4\""
+
+msgid "Open a meeting to play chess"
+msgstr "Abrir una reunión para jugar al ajedrez"
+
+msgid "Open items"
+msgstr "Abrir elementos"
+
+msgid "Open link in ..."
+msgstr "Abrir enlace en ..."
+
+msgid "Open list of speakers"
+msgstr "Abrir la lista de oradores"
+
+msgid "Open meeting"
+msgstr "Abrir reunión"
+
+msgid "Open projection dialog"
+msgstr "Abrir el diálogo de proyección"
+
+msgid "OpenSlides URL"
+msgstr "OpenSlides URL"
+
+msgid "OpenSlides access data"
+msgstr "Datos de accesso de OpenSlides"
+
+msgid "OpenSlides help (FAQ)"
+msgstr "Ayuda de OpenSlides (PREGUNTAS MÁS FRECUENTES)"
+
+msgid ""
+"OpenSlides offers various speaking list customizations for use in "
+"parliament. These include the configuration of speaking time quotas for "
+"parliamentary groups (e.g. fractions, coalitions) as well as extended types "
+"of speeches such as short interventions and (parliamentary) interposed "
+"questions."
+msgstr ""
+"OpenSlides ofrece diversas opciones de personalización de la lista de "
+"oradores para su uso en el parlamento. Entre ellas se incluyen la "
+"configuración de cuotas de tiempo de intervención para los grupos "
+"parlamentarios (por ejemplo, fracciones, coaliciones), así como tipos de "
+"intervenciones ampliadas, como intervenciones breves y preguntas "
+"intercaladas (parlamentarias)."
+
+msgid "OpenSlides recommends"
+msgstr "OpenSlides recomienda"
+
+msgid "Option"
+msgstr "Opción"
+
+msgid "Options"
+msgstr "Opciones"
+
+msgid "Organization"
+msgstr "Organización"
+
+msgid "Organization Management Level changed"
+msgstr "Organización Nivel de gestión modificado"
+
+msgid "Organization admin"
+msgstr "Administrador de la organización"
+
+msgid "Organization language"
+msgstr "Idioma de la organización"
+
+msgid "Organization specific information"
+msgstr "Información específica de la organización"
+
+msgid "Organizations"
+msgstr "Organizaciones"
+
+msgid "Origin"
+msgstr "Origen"
+
+msgid "Origin motion deleted"
+msgstr "Moción de origen eliminada"
+
+msgid "Original"
+msgstr "original"
+
+msgid "Original identifier"
+msgstr "Identificador original"
+
+msgid "Original submitter"
+msgstr "Remitente original"
+
+msgid "Original version"
+msgstr "Versión original"
+
+msgid "Original version with changes"
+msgstr "Versión original con cambios"
+
+msgid "Out of sync"
+msgstr "Desincronizado"
+
+msgid "Outside"
+msgstr "Fuera"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "PDF ballot paper logo"
+msgstr "logo de la papeleta de votación en PDF"
+
+msgid "PDF footer logo (left)"
+msgstr "PDF de logo a pie de página (izquierda)"
+
+msgid "PDF footer logo (right)"
+msgstr "PDF de logo a pie de página (derecha)"
+
+msgid "PDF header logo (left)"
+msgstr "PDF de logo de cabecera (izquierda)"
+
+msgid "PDF header logo (right)"
+msgstr "PDF de logo de cabecera (derecha)"
+
+msgid "PDF options"
+msgstr "Opciones de PDF"
+
+msgid "Page"
+msgstr "Página"
+
+msgid "Page format"
+msgstr "Formato de la página"
+
+msgid "Page layout"
+msgstr "Diseño de la página"
+
+msgid "Page margin bottom in mm"
+msgstr "Margen inferior de la página en mm"
+
+msgid "Page margin left in mm"
+msgstr "Margen de la página a la izquierda en mm"
+
+msgid "Page margin right in mm"
+msgstr "Margen de la página a la derecha en mm"
+
+msgid "Page margin top in mm"
+msgstr "Margen superior de la página en mm"
+
+msgid "Page number alignment in PDF"
+msgstr "Alineación del número de página en PDF"
+
+msgid "Page numbers"
+msgstr "números de página"
+
+msgid "Paragraph"
+msgstr "Párrafo"
+
+msgid "Paragraph-based, Diff-enabled"
+msgstr "Basado en párrafos, habilitado para Diff"
+
+msgid "Parallel upload"
+msgstr "Carga paralela"
+
+msgid "Parent agenda item"
+msgstr "Artículo superior de la agenda"
+
+msgid "Parent committee"
+msgstr "Comité superior"
+
+msgid "Parent committee name"
+msgstr "Nombre del comité superior"
+
+msgid "Parent motion text changed"
+msgstr "Texto de la moción principal modificado "
+
+msgid "Parliament options"
+msgstr "Opciones parlamentarias"
+
+msgid "Participant"
+msgstr "Participante"
+
+msgid "Participant added to group {} in meeting {}"
+msgstr "Participante añadido/a al grupo {} en la reunión {}"
+
+msgid "Participant added to group {} in meeting {}."
+msgstr "Participante añadido/a al grupo {} en la reunión {}."
+
+msgid "Participant added to meeting {}."
+msgstr "Participante añadido/a a la reunión {}."
+
+msgid "Participant added to multiple groups in meeting {}"
+msgstr "Participante añadido/a a varios grupos en la reunión {}"
+
+msgid "Participant added to multiple groups in multiple meetings"
+msgstr "Participante añadido/a a varios grupos en varias reuniones"
+
+msgid "Participant created"
+msgstr "Participante creado/a"
+
+msgid "Participant created in meeting {}"
+msgstr "Participante creado/a en reunión {}"
+
+msgid "Participant data updated in meeting {}"
+msgstr "Datos de los/as participantes actualizados en la reunión {}"
+
+msgid "Participant data updated in multiple meetings"
+msgstr ""
+"Actualización de los datos de los/as participantes en varias reuniones"
+
+msgid "Participant deleted"
+msgstr "Participante eliminado/a"
+
+msgid "Participant deleted in meeting {}"
+msgstr "Participante eliminado/a de la reunión {}"
+
+msgid "Participant number"
+msgstr "Número de participante"
+
+msgid "Participant removed from group {} in meeting {}"
+msgstr "Participante eliminado/a del grupo {} en la reunión {}"
+
+msgid "Participant removed from meeting {}"
+msgstr "Participante suprimido/a de la reunión {}"
+
+msgid "Participant removed from multiple groups in meeting {}"
+msgstr "Participante eliminado/a de varios grupos en reunión {}"
+
+msgid "Participant removed from multiple groups in multiple meetings"
+msgstr "Participante suprimido/a de varios grupos en varias reuniones"
+
+msgid "Participants"
+msgstr "Participantes"
+
+msgid "Participants (PDF settings)"
+msgstr "Participantes (Configuración PDF)"
+
+msgid ""
+"Participants and administrators are copied completely and cannot be edited "
+"here."
+msgstr ""
+"Los/as participantes y los/as administradores/as se copian completamente y "
+"no se pueden editar aquí."
+
+msgid "Participants created"
+msgstr "Participantes creados/as"
+
+msgid "Participants skipped"
+msgstr "Participantes omitidos/as"
+
+msgid "Participants updated"
+msgstr "Participantes actualizados/as"
+
+msgid "Participants with errors"
+msgstr "Participantes con errores"
+
+msgid "Participants with warnings: affected cells will be skipped"
+msgstr "Participantes con advertencias: Las celdas afectadas serán omitidas"
+
+msgid "Particles"
+msgstr "Partículas"
+
+msgid "Password"
+msgstr "Contraseña"
+
+msgid "Password changed"
+msgstr "Contraseña modificada"
+
+msgid "Password changed successfully!"
+msgstr "La contraseña ha sido cambiada con éxito."
+
+msgid "Passwords do not match"
+msgstr "La contraseña antigua no coincide."
+
+msgid "Paste/write your topics in this textbox."
+msgstr "Pegue/escriba sus temas en este cuadro de texto."
+
+msgid "Pause speech"
+msgstr "Pausar discurso"
+
+msgid "Permissions"
+msgstr "Permisos"
+
+msgid "Person-related fields"
+msgstr "Campos relacionados las personas"
+
+msgid "Personal data changed"
+msgstr "Cambio de datos personales"
+
+msgid "Personal information"
+msgstr "Información personal"
+
+msgid "Personal note"
+msgstr "Nota personal"
+
+msgid "Personal notes"
+msgstr "Notas personales"
+
+msgid "Phase"
+msgstr "Fase"
+
+msgid "Playing against"
+msgstr "Jugando contra"
+
+msgid "Please allow OpenSlides to access your microphone and/or camera"
+msgstr "Permita que OpenSlides acceda a su micrófono y/o cámara"
+
+msgid "Please enter a name for the new directory:"
+msgstr "Por favor, introducza un nombre para el nuevo directorio:"
+
+msgid "Please enter a name for the new workflow:"
+msgstr "Introduzca un nombre para el nuevo flujo de trabajo:"
+
+msgid "Please enter a valid email address!"
+msgstr "¡Por favor, introduzca un correo electrónico válido!"
+
+msgid "Please enter your new password"
+msgstr "Por favor, introduzca su nueva contraseña"
+
+msgid "Please join the conference room now!"
+msgstr "¡Por favor, únase a la sala de conferencias ahora!"
+
+msgid "Please select a primary account."
+msgstr "Por favor, seleccione una cuenta principal."
+
+msgid "Please select a vote weight greater than or equal to 0.000001"
+msgstr ""
+"Por favor, seleccione una ponderación de voto igual o superior a 0.000001"
+
+msgid "Please select a vote weight greater than zero."
+msgstr "Por favor, seleccione una ponderación de voto superior a 0."
+
+msgid "Please select the directory:"
+msgstr "Por favor, seleccione el directorio:"
+
+msgid ""
+"Please select your target meetings and enter the name of an existing group "
+"which should be assigned to the account in each meeting."
+msgstr ""
+"Por favor, seleccione las reuniones de destino e introduzca el nombre de un "
+"grupo existente, el cual se debe asignar a la cuenta en cada reunión."
+
+msgid "Please update your browser or contact your system administration."
+msgstr ""
+"Por favor, actualice su navegador o póngase en contacto con la "
+"administración de su sistema."
+
+msgid "Please vote now!"
+msgstr "¡Por favor, vote ahora!"
+
+msgid "Point of order"
+msgstr "Cuestión de orden"
+
+msgid "Polls"
+msgstr "Encuestas"
+
+msgid ""
+"Possible placeholders for email subject and body: {title}, {first_name}, "
+"{last_name}, {groups}, {structure_levels}, {event_name}, {url}, {username} "
+"and {password}"
+msgstr ""
+"Posibles marcadores de posición para el asunto y el cuerpo del correo "
+"electrónico: {title}, {first_name}, {last_name}, {groups}, "
+"{structure_levels}, {event_name}, {url}, {username} y {password}"
+
+msgid "Possible points of order"
+msgstr "Posibles cuestiones de orden"
+
+msgid "Preamble text for PDF document (all elections)"
+msgstr "Texto inicial para el documento PDF (todas las elecciones)"
+
+msgid "Preamble text for PDF documents of motions"
+msgstr "Texto inicial para los documentos PDF de las mociones"
+
+msgid "Predefined seconds of new countdowns"
+msgstr "Tiempo en segundos predeterminado para nuevas cuentas regresivas"
+
+msgid "Prefix"
+msgstr "Prefijo"
+
+msgid "Prefix for the motion identifier of amendments"
+msgstr "Prefijo para el identificador de moción de las enmiendas"
+
+msgid "Preload original motions"
+msgstr "Precargar mociones originales"
+
+msgid "Presence"
+msgstr "Presencia"
+
+msgid "Present"
+msgstr "Presente"
+
+msgid "Present entitled users"
+msgstr "Usuarios/as con derecho a presentar"
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Previous page"
+msgstr "Página anterior"
+
+msgid "Previous slides"
+msgstr "Diapositivas anteriores"
+
+msgid "Primary color"
+msgstr "Color principal"
+
+msgid "Principals"
+msgstr "Principales"
+
+msgid "Privacy Policy"
+msgstr "Política de privacidad"
+
+msgid "Privacy policy"
+msgstr "Política de privacidad"
+
+msgid "Private key of Service Provider (SP)"
+msgstr "Clave privada del proveedor de servicios (PS)"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Process handling"
+msgstr "Gestión de procesos"
+
+msgid "Project"
+msgstr "Proyectar"
+
+msgid "Project active structure level"
+msgstr "Nivel de estructura activa del proyecto"
+
+msgid "Project all structure levels"
+msgstr "Proyectar todos los niveles de estructura"
+
+msgid "Project selection?"
+msgstr "¿Selección del proyecto?"
+
+msgid "Projection"
+msgstr "Proyección"
+
+msgid "Projection defaults"
+msgstr "Predeterminaciones de proyección"
+
+msgid "Projections"
+msgstr "proyecciones"
+
+msgid "Projector"
+msgstr "Proyector"
+
+msgid "Projector h1"
+msgstr "Proyector h1"
+
+msgid "Projector h2"
+msgstr "Proyector h2"
+
+msgid "Projector header image"
+msgstr "Imagen de cabecera del proyector"
+
+msgid "Projector logo"
+msgstr "Logo del proyector"
+
+msgid "Projectors"
+msgstr "Proyectores"
+
+msgid "Pronoun"
+msgstr "Pronombre"
+
+msgid "Proxy holders"
+msgstr "Apoderado"
+
+msgid "Public"
+msgstr "Público"
+
+msgid "Public access"
+msgstr "Acceso público"
+
+msgid "Public item"
+msgstr "artículo público"
+
+msgid "Public template"
+msgstr "Plantilla pública"
+
+msgid "Public template required for creating new meeting"
+msgstr "Necesita una plantilla pública para crear una nueva reunión"
+
+msgid "Publish"
+msgstr "Publicar"
+
+msgid "Publish immediately"
+msgstr "Publicar inmediatamente"
+
+msgid "Put all candidates on the list of speakers"
+msgstr "Poner a todos los candidatos en la lista de oradores"
+
+msgid "Queue"
+msgstr "Cola de espera"
+
+msgid "Rank"
+msgstr "Rango"
+
+msgid "Re-add last speaker"
+msgstr "Volver a añadir el último orador"
+
+msgid "Re-count logged-in users"
+msgstr "Recontar usuarios/as conectados/as"
+
+msgid "Reason"
+msgstr "Razón"
+
+msgid "Reason required for creating new motion"
+msgstr "Razón necesaria para crear una nueva moción"
+
+msgid "Receipt of contributions"
+msgstr "Recepción de contribuciones"
+
+msgid "Receive motions"
+msgstr "Recibir mociones"
+
+msgid "Receive motions from"
+msgstr "Recibir mociones de"
+
+msgid "Received votes"
+msgstr "Votos recibidos"
+
+msgid "Recommendation"
+msgstr "Recomendación"
+
+msgid "Recommendation changed"
+msgstr "Recomendación cambiado"
+
+msgid "Recommendation label"
+msgstr "Etiqueta de recomendación"
+
+msgid ""
+"Recommendation of motions in such a state can only be seen by motion "
+"managers."
+msgstr ""
+"Las recomendaciones de mociones en tal estado solo pueden ser vistas por los"
+" administradores de mociones."
+
+msgid "Recommendation reset"
+msgstr "Reajustar recomendación"
+
+msgid "Recommendation set to {}"
+msgstr "Recomendación establecido en {}"
+
+msgid "Redo"
+msgstr "Rehacer"
+
+msgid "Reenter to conference room"
+msgstr "Entrar de nuevo en la sala de conferencias"
+
+msgid "Referring motions"
+msgstr "Mociones de referencia"
+
+msgid "Refresh"
+msgstr "Actualizar"
+
+msgid "Reject"
+msgstr "Rechazar"
+
+msgid "Rejected"
+msgstr "Rechazado"
+
+msgid "Relevant information could not be accessed"
+msgstr "No se ha podido acceder a la información relevante"
+
+msgid "Reload page"
+msgstr "Recargar página"
+
+msgid "Remove"
+msgstr "Eliminar"
+
+msgid ""
+"Remove URL to deactivate livestream. Check extra group permission to see "
+"livestream."
+msgstr ""
+"Eliminar la URL para desactivar la transmisión en vivo. Compruebe el permiso"
+" de grupo adicional para ver la transmisión en vivo."
+
+msgid "Remove all next speakers"
+msgstr "Eliminar a todos/as los/as siguientes oradores/as"
+
+msgid "Remove all previous speakers"
+msgstr "Eliminar a todos los oradores anteriores"
+
+msgid "Remove all speakers"
+msgstr "Eliminar todos oradores"
+
+msgid "Remove candidate"
+msgstr "Eliminar el candidato"
+
+msgid "Remove file"
+msgstr "Eliminar el archivo"
+
+msgid "Remove forward"
+msgstr "Quitar el delantero"
+
+msgid "Remove from agenda"
+msgstr "Eliminar del orden del día"
+
+msgid "Remove from motion block"
+msgstr "Eliminar del bloque de mociones"
+
+msgid "Remove link"
+msgstr "Eliminar enlace"
+
+msgid "Remove me"
+msgstr "Quitarme"
+
+msgid "Remove option"
+msgstr "Eliminar la opción"
+
+msgid "Remove point of order"
+msgstr "eliminar la cuestión de orden"
+
+msgid "Reopen"
+msgstr "Reabrir"
+
+msgid "Replacement"
+msgstr "Sustitución"
+
+msgid "Reply address"
+msgstr "Dirección de respuesta"
+
+msgid "Request"
+msgstr "Solicite"
+
+msgid "Request \"WhoAmI\" failed"
+msgstr "Solicitud \"WhoAmI\" fallida"
+
+msgid "Requests to speak"
+msgstr "Solicitud la palabra"
+
+msgid "Required"
+msgstr "Necesario"
+
+msgid ""
+"Required comma or semicolon separated values with these column header names "
+"in the first row:"
+msgstr ""
+"Requiere valores separados por comas o punto y coma con estos nombres de "
+"encabezados de columna en la primera fila"
+
+msgid "Required permissions to view this page:"
+msgstr "Permisos necesarios para ver esta página:"
+
+msgid "Requires permission to manage lists of speakers"
+msgstr "Necesita permisos para gestionar la lista de ponentes"
+
+msgid "Requires permission to manage motion metadata"
+msgstr "Necesita permisos para gestionar los metadatos de la moción"
+
+msgid "Requires permission to see origin motions"
+msgstr "Necesita permisos para ver las mociones originales"
+
+msgid "Reset"
+msgstr "Restablecer"
+
+msgid "Reset cache"
+msgstr "Restablecer caché"
+
+msgid "Reset password"
+msgstr "Restablecer contraseña"
+
+msgid "Reset passwords to the default ones"
+msgstr "Restablecer las contraseñas por defecto"
+
+msgid "Reset recommendation"
+msgstr "Restablecer recomendación"
+
+msgid "Reset state"
+msgstr "Restablecer el estado"
+
+msgid "Reset timer"
+msgstr "Restablecer temporizador"
+
+msgid "Reset to default settings"
+msgstr "Restablecer opciones por defecto"
+
+msgid "Resolution and size"
+msgstr "Resolución y tamaño"
+
+msgid "Restart livestream"
+msgstr "Reiniciar la transmisión en vivo"
+
+msgid ""
+"Restrict delegation principals from adding themselves to the list of "
+"speakers"
+msgstr ""
+"Restringir a los/as delegados/as principales la posibilidad de añadirse a la"
+" lista de oradores/as"
+
+msgid "Restrict delegation principals from creating motions/amendments"
+msgstr ""
+"Restringir a los/as delegados/as principales la creación de "
+"mociones/enmiendas"
+
+msgid "Restrict delegation principals from supporting motions"
+msgstr "Restringir a los/as delegados/as principales el apoyo a las mociones"
+
+msgid "Restrict delegation principals from voting"
+msgstr "Restringir el voto de los/as delegados/as principales "
+
+msgid "Restrictions"
+msgstr "Restricciones"
+
+msgid "Result"
+msgstr "Resultado"
+
+msgid "Results"
+msgstr "Resultados"
+
+msgid "Resume speech"
+msgstr "Reanudar discurso"
+
+msgid "Retrieving vote status... Please wait!"
+msgstr "Recuperando el estado de la votación... ¡Por favor, espere!"
+
+msgid "Right"
+msgstr "Derecha"
+
+msgid "Roman"
+msgstr "Romano"
+
+msgid "Rows with warnings"
+msgstr "Filas con advertencias"
+
+msgid "SSO"
+msgstr "SSO"
+
+msgid "SSO Identification"
+msgstr "Identificación SSO"
+
+msgid "SSO identification"
+msgstr "Identificación SSO"
+
+msgid "Same email"
+msgstr "Mismo correo electrónico"
+
+msgid "Same given and surname"
+msgstr "Mismo nombre y apellido"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Save all changes"
+msgstr "Guardar todos los cambios"
+
+msgid "Save editorial final version"
+msgstr "Guardar la versión final de la editorial"
+
+msgid "Scan this QR code to open URL."
+msgstr "Escanee este código QR para abrir el URL."
+
+msgid "Scroll down"
+msgstr "Desplazar hacia abajo"
+
+msgid "Scroll down (big step)"
+msgstr "Desplazar hacia abajo (gran paso)"
+
+msgid "Scroll up"
+msgstr "Desplazar hacia arriba"
+
+msgid "Scroll up (big step)"
+msgstr "Desplazar hacia arriba (gran paso)"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Search player"
+msgstr "Buscar jugador"
+
+msgid "Searching for players ..."
+msgstr "Buscando jugadores/as ..."
+
+msgid "Select"
+msgstr "Seleccione"
+
+msgid "Select all"
+msgstr "Seleccione todo"
+
+msgid "Select file"
+msgstr "Seleccione un archivo"
+
+msgid "Select meetings ..."
+msgstr "Seleccione reuniones ..."
+
+msgid "Select paragraphs"
+msgstr "Seleccionar párrafos"
+
+msgid "Select participant"
+msgstr "Selecciona un/a participante"
+
+msgid "Select speaker"
+msgstr "Selecciona un/a portavoz"
+
+msgid "Send"
+msgstr "Enviar"
+
+msgid "Send invitation email"
+msgstr "Enviar invitación por correo electrónico"
+
+msgid "Sender name"
+msgstr "Nombre del remitente"
+
+msgid "Sending an invitation email"
+msgstr "Enviar un correo electrónico de invitación"
+
+msgid "Separator used for all CSV exports and examples"
+msgstr "Separador usado para la exportación de todos archivos CSV y ejemplos"
+
+msgid "Sequential number"
+msgstr "Número secuencial"
+
+msgid "Serially numbered"
+msgstr "Numerados en serie"
+
+msgid "Server settings required to activate Jitsi Meet integration."
+msgstr ""
+"Configuración del servidor necesaria para activar la integración de Jitsi "
+"Meet."
+
+msgid "Set active"
+msgstr "Conjunto presente"
+
+msgid "Set as favorite"
+msgstr "Establecer como favorito"
+
+msgid "Set as not favorite"
+msgstr "Establecer como no favorito"
+
+msgid "Set as parent"
+msgstr "Establecer como principal"
+
+msgid "Set as reference projector"
+msgstr "Establecer como proyector de referencia"
+
+msgid "Set as template"
+msgstr "Establecer como plantilla"
+
+msgid "Set category"
+msgstr "Establecer categoría"
+
+msgid "Set external"
+msgstr "Establecer externo"
+
+msgid "Set external status for selected accounts"
+msgstr "Establecer el estado externo de las cuentas seleccionadas"
+
+msgid "Set favorite"
+msgstr "Establecer el favorito"
+
+msgid "Set forward"
+msgstr "Adelantar "
+
+msgid "Set hidden"
+msgstr "Establecer ocultado"
+
+msgid "Set identifier"
+msgstr "Establecer identificador"
+
+msgid "Set inactive"
+msgstr "Conjunto no presente"
+
+msgid "Set internal"
+msgstr "Establecer interno"
+
+msgid "Set it manually"
+msgstr "Configúrelo manualmente"
+
+msgid "Set live voting enabled by default"
+msgstr "Establecer la votación en directo de forma predeterminada"
+
+msgid "Set lock out ..."
+msgstr "Establecer bloqueo ..."
+
+msgid "Set motion block"
+msgstr "Establecer bloque de mociones"
+
+msgid "Set natural person ..."
+msgstr "Establecer persona física ..."
+
+msgid "Set not present in meeting {}"
+msgstr "Conjunto no presente en la reunión {}"
+
+msgid "Set or remove motion forwarding from the selected committees to:"
+msgstr ""
+"Establecer o eliminar el reenvío de moción de los comités seleccionados a:"
+
+msgid "Set presence ..."
+msgstr "Establecer presencia ..."
+
+msgid "Set present in meeting {}"
+msgstr "Conjunto presente en la reunión {}"
+
+msgid "Set public"
+msgstr "Establecer público"
+
+msgid "Set recommendation"
+msgstr "Establecer recomendación"
+
+msgid "Set status"
+msgstr "Ponga estatus"
+
+msgid "Set status for selected accounts"
+msgstr "Establecer el estado de las cuentas seleccionadas"
+
+msgid "Set status for selected participants:"
+msgstr "Establecer el estado de los/as participantes seleccionados/as:"
+
+msgid "Set submission timestamp"
+msgstr "Establecer marca de tiempo de envío"
+
+msgid "Set submitters"
+msgstr "Establecer los remitentes"
+
+msgid "Set tags"
+msgstr "Establecer etiquetas"
+
+msgid "Set workflow"
+msgstr "Establecer el flujo de trabajo"
+
+msgid "Set/remove home committee"
+msgstr "Establecer/eliminar comité local"
+
+msgid "Set/remove meeting"
+msgstr "Fijar/retirar reunión"
+
+msgid "Sets this projector as the reference for the current list of speakers"
+msgstr ""
+"Establece este proyector como referencia para la lista actual de oradores"
+
+msgid "Settings"
+msgstr "Configuración"
+
+msgid "Short form for amendments"
+msgstr "Formulario abreviado para enmiendas"
+
+msgid "Show all changes"
+msgstr "Mostrar todos los cambios"
+
+msgid "Show amendment"
+msgstr "Mostrar la enmienda"
+
+msgid "Show amendment in parent motion"
+msgstr "Mostrar la enmienda en la moción principal"
+
+msgid "Show amendments together with motions"
+msgstr "Mostrar enmienda junto con las mociones"
+
+msgid "Show applause amount"
+msgstr "Mostrar cantidad de aplausos"
+
+msgid "Show checkbox to record decision"
+msgstr "Mostrar la casilla para registrar la decisión"
+
+msgid "Show clock"
+msgstr "Mostrar reloj"
+
+msgid "Show committee"
+msgstr "Mostrar el comité"
+
+msgid "Show conference room"
+msgstr "Mostrar sala de conferencias"
+
+msgid "Show entire motion text"
+msgstr "Mostrar todo el texto del moción"
+
+msgid "Show full text"
+msgstr "Mostrar el texto completo"
+
+msgid "Show header and footer"
+msgstr "Mostrar cabecera y pie de página"
+
+msgid "Show hint »first speech« in the list of speakers management view"
+msgstr ""
+"Mostrar la pista \"primer discurso\" en la vista de gestión de la lista de "
+"oradores/as"
+
+msgid "Show internal items when projecting agenda"
+msgstr "Mostrar asuntos internos al proyectar la agenda"
+
+msgid "Show live conference window"
+msgstr "Mostrar la pantalla de conferencia en vivo"
+
+msgid "Show logo"
+msgstr "Mostrar logo"
+
+msgid "Show main menu"
+msgstr "Mostrar menú principal"
+
+msgid "Show meta information box beside the title on projector"
+msgstr "Mostrar el cuadro de información meta junto al título en el proyector"
+
+msgid "Show motion submitters in the agenda"
+msgstr "Mostrar los solicitantes de la moción en la agenda"
+
+msgid "Show motion text on projector"
+msgstr "Mostrar el texto de moción en el proyector"
+
+msgid "Show orange countdown in the last x seconds of speaking time"
+msgstr ""
+"Mostrar en naranja la cuenta regresiva en los últimos x segundos de tiempo "
+"de palabra"
+
+msgid "Show password"
+msgstr "Mostrar contraseña"
+
+msgid "Show reason on projector"
+msgstr "Mostrar la razón en el proyector"
+
+msgid "Show recommendation extension field"
+msgstr "Mostrar el campo de extensión de la recomendación"
+
+msgid "Show recommendation on projector"
+msgstr "Mostrar la recomendación en el proyector"
+
+msgid "Show referring motions"
+msgstr "Mostrar las mociones de referencia"
+
+msgid "Show report"
+msgstr "Mostrar informe"
+
+msgid "Show state extension field"
+msgstr "Mostrar el campo de extensión del estado"
+
+msgid "Show submitters and recommendation/state in table of contents"
+msgstr "Mostrar los solicitantes y la recomendación/estado en el índice"
+
+msgid "Show the amount of speakers in subtitle of list of speakers slide"
+msgstr ""
+"Mostrar la cantidad de oradores en el subtítulo de la diapositiva de la "
+"lista de oradores"
+
+msgid "Show the sequential number for a motion"
+msgstr "Mostrar el número secuencial de una moción"
+
+msgid "Show this text on the login page"
+msgstr "Mostrar este texto en la página de inicio de sesión."
+
+msgid "Show title"
+msgstr "Mostrar título"
+
+msgid "Show topic navigation in detail view"
+msgstr "Mostrar navegación por temas en la vista detallada"
+
+msgid ""
+"Shows a button with help icon to connect to an extra Jitsi conference room "
+"for technical audio/video tests."
+msgstr ""
+"Muestra un botón con un icono de ayuda para conectarse a una sala de "
+"conferencias Jitsi adicional para realizar pruebas técnicas de audio/vídeo."
+
+msgid ""
+"Shows if livestream is not started. Recommended image format: 500x200px, PNG"
+" or JPG"
+msgstr ""
+"Se muestra si la transmisión en vivo no está iniciado. Formato de imagen "
+"recomendado: 500x200px, PNG o JPG"
+
+msgid ""
+"Shows the given image as applause particle. Recommended image format: "
+"24x24px, PNG, JPG or SVG"
+msgstr ""
+"Muestra la imagen dada como partícula de aplauso. Formato de imagen "
+"recomendado: 24x24px, PNG, JPG o SVG"
+
+msgid "Single Sign-On settings"
+msgstr "Configuración de inicio de sesión único"
+
+msgid "Single votes"
+msgstr "Votos individuales"
+
+msgid "Some csv values could not be read correctly."
+msgstr "Algunos valores de csv no pudieron ser leidos correctamente."
+
+msgid ""
+"Some mails could not be sent. There may be a problem communicating with the "
+"mail server, please contact your admin."
+msgstr ""
+"Algunos emails no pudieron ser enviados. Podría haber algún problema en la "
+"comunicación con el servidor, póngase en contacto con su administrador."
+
+msgid "Sort"
+msgstr "Ordenar"
+
+msgid "Sort agenda"
+msgstr "Ordenar la agenda"
+
+msgid "Sort by identifier"
+msgstr "Ordenar por identificador"
+
+msgid "Sort categories"
+msgstr "Ordenar las categorías"
+
+msgid "Sort comments"
+msgstr "Ordenar los comentarios"
+
+msgid "Sort election results by amount of votes"
+msgstr "Ordenar los resultados electorales por cantidad de votos"
+
+msgid "Sort motions"
+msgstr "Ordenar las mociones"
+
+msgid "Sort motions by"
+msgstr "Ordenar las mociones por"
+
+msgid "Sort participant names on single votes projection by"
+msgstr ""
+"Ordenar los nombres de los/as participantes en la proyección de votos únicos"
+" por"
+
+msgid "Sort workflow"
+msgstr "Ordenar el flujo de trabajo"
+
+msgid "Source"
+msgstr "Fuente"
+
+msgid "Source code"
+msgstr "Código fuente"
+
+msgid "Speaker"
+msgstr "Orador/a"
+
+msgid "Speakers"
+msgstr "Oradores/as"
+
+msgid "Speaking time – current contribution"
+msgstr "Tiempo de intervención – contribución actual"
+
+msgid "Speaking times"
+msgstr "Tiempos de intervención"
+
+msgid "Speaking times – overview structure levels"
+msgstr "Tiempos de intervención – resumen de los niveles de estructura"
+
+msgid "Speech start time"
+msgstr "Hora de inicio del discurso"
+
+msgid "Speech type"
+msgstr "Tipo de discurso"
+
+msgid "Spokesperson"
+msgstr "Portavoz"
+
+msgid "Spokespersons"
+msgstr "Portavoces"
+
+msgid "Stalemate! It's a draw!"
+msgstr "¡Empate! ¡Es un empate!"
+
+msgid "Start and end time must either both be set or both be empty"
+msgstr ""
+"La hora de inicio y la hora de finalización deben estar configuradas o estar"
+" vacías."
+
+msgid "Start date"
+msgstr "Fecha de inicio"
+
+msgid "Start line number"
+msgstr "Número de línea inicial"
+
+msgid "Start time"
+msgstr "Tiempo de inicio"
+
+msgid "Start voting"
+msgstr "Empezar a votar"
+
+msgid "State"
+msgstr "Estado"
+
+msgid "State changed"
+msgstr "Estado cambiado"
+
+msgid "State set to {}"
+msgstr "Estado establecido en {}"
+
+msgid "Statistics"
+msgstr "Estadísticas"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Stop"
+msgstr "Parar"
+
+msgid "Stop & publish"
+msgstr "Parar y publicar"
+
+msgid "Stop counting"
+msgstr "Deja de contar"
+
+msgid "Stop voting"
+msgstr "Dejar de votar"
+
+msgid "Stop waiting"
+msgstr "Dejar de esperar"
+
+msgid "Stop, publish & anonymize"
+msgstr "Detener, publicar & anonimizar"
+
+msgid "Strikethrough"
+msgstr "Tachado"
+
+msgid "Structure level"
+msgstr "Nivel de estructura"
+
+msgid "Structure levels"
+msgstr "Niveles de estructura"
+
+msgid "Structure levels created"
+msgstr "Niveles de estructura creados"
+
+msgid "Subcategory"
+msgstr "Subcategoría"
+
+msgid "Subcommittees"
+msgstr "Subcomités"
+
+msgid "Submission date"
+msgstr "Fecha de presentación"
+
+msgid "Submit selection now?"
+msgstr "¿Someter la selección ahora?"
+
+msgid "Submit vote now"
+msgstr "Enviar el voto ahora"
+
+msgid "Submitter"
+msgstr "Remitente"
+
+msgid "Submitter may set state to"
+msgstr "El remitente puede establecer el estado en"
+
+msgid "Submitters"
+msgstr "Solicitantes"
+
+msgid "Submitters changed"
+msgstr "Solicitantes cambiados"
+
+msgid "Subscript"
+msgstr "subíndice"
+
+msgid "Subtract"
+msgstr "Restar"
+
+msgid "Suitable accounts found"
+msgstr "Cuentas adecuadas encontradas"
+
+msgid "Sum of votes"
+msgstr "Suma de votos"
+
+msgid "Sum of votes without general options"
+msgstr "Suma de votos sin opciones generales"
+
+msgid "Summary"
+msgstr "Resumen"
+
+msgid "Summary of changes"
+msgstr "Resumen de cambios"
+
+msgid "Summary of changes:"
+msgstr "Resumen de cambios: "
+
+msgid "Superadmin"
+msgstr "Superadmin"
+
+msgid "Superadmin actions"
+msgstr "Acciones del superadministrador"
+
+msgid "Superadmin settings"
+msgstr "Configuración del superadministrador"
+
+msgid "Superscript"
+msgstr "Superíndice"
+
+msgid "Support"
+msgstr "Soporte"
+
+msgid "Supporters"
+msgstr "Seguidores"
+
+msgid "Supporters changed"
+msgstr "Seguidores cambiados"
+
+msgid "Surname"
+msgstr "Apellido"
+
+msgid "Swap mandates"
+msgstr "Intercambiar mandatos"
+
+msgid "Switch"
+msgstr "Cambiar"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "Table of contents"
+msgstr "Tabla de contenidos"
+
+msgid "Tag"
+msgstr "Etiqueta"
+
+msgid "Tags"
+msgstr "Etiquetas"
+
+msgid "Target meeting"
+msgstr "Reunión de destino"
+
+msgid "Text"
+msgstr "Texto"
+
+msgid "Text color"
+msgstr "Color de texto"
+
+msgid "Text for this option couldn't load."
+msgstr "El texto de esta opción no se ha podido cargar."
+
+msgid "Text import"
+msgstr "Importación de textos"
+
+msgid "Text separator"
+msgstr "Separador de texto"
+
+msgid "Text to display"
+msgstr "Texto para mostrar"
+
+msgid "Text version"
+msgstr "Versión del texto"
+
+msgid "The account is deactivated."
+msgstr "La cuenta está desactivada."
+
+msgid "The affected columns will not be imported."
+msgstr "Las columnas afectadas no se importarán."
+
+msgid "The assembly may decide:"
+msgstr "La asamblea podrá decidir:"
+
+msgid "The event manager has not set up a legal notice yet."
+msgstr "El gestor del evento aún no ha establecido un aviso legal."
+
+msgid "The event manager has not set up a privacy policy yet."
+msgstr ""
+"El gestor del evento aún no ha establecido una política de privacidad."
+
+msgid "The fields are defined as follows"
+msgstr "Los campos se definen de la siguiente manera:"
+
+msgid "The file has too few columns to be parsed properly."
+msgstr "El archivo tiene muy pocas columnas para ser analizado correctamente."
+
+msgid ""
+"The import can not proceed. There is likely a problem with the import data, "
+"please check the preview for details."
+msgstr ""
+"La importación no puede continuar. Es probable que haya un problema con los "
+"datos de importación. Compruebe la vista previa para obtener más detalles."
+
+msgid "The import is in progress, please wait ..."
+msgstr "Importación en curso, por favor espere ..."
+
+msgid ""
+"The import returned warnings. This does not mean that it failed, but some "
+"data may have been imported differently. Usually the warnings will be the "
+"same as during the preview, but as there is a possibility that new ones have"
+" arisen, the relevant rows will be displayed below."
+msgstr ""
+"La importación ha generado advertencias. Esto no significa que haya fallado,"
+" pero es posible que algunos datos se hayan importado de forma diferente. "
+"Por lo general, las advertencias serán las mismas que durante la vista "
+"previa, pero como existe la posibilidad de que hayan surgido otras nuevas, "
+"las filas correspondientes se mostrarán a continuación."
+
+msgid "The import was successful."
+msgstr "Importación con éxito."
+
+msgid "The input data for voting is invalid."
+msgstr "Los datos introducidos para la votación no son válidos."
+
+msgid "The link is broken. Please contact your system administrator."
+msgstr ""
+"El enlace no funciona. Por favor, póngase en contacto con su administrador "
+"del sistema."
+
+msgid "The list of speakers is closed."
+msgstr "La lista de oradores/as está cerrada."
+
+msgid ""
+"The maximum number of characters per line. Relevant when line numbering is "
+"enabled. Min: 40. Note: Check PDF export and font."
+msgstr ""
+"El número máximo de caracteres por línea. Es relevante cuando la numeración "
+"de líneas está habilitada. Mínimo: 40. Nota: Comprueba la exportación a PDF "
+"y la fuente."
+
+msgid "The number has to be greater than 0."
+msgstr "El número tiene que ser mayor que 0."
+
+msgid "The organizer is responsible for the content under press law."
+msgstr "El organizador es responsable del contenido según la ley de prensa."
+
+msgid "The parent motion is not available."
+msgstr "La moción principal no está disponible."
+
+msgid "The process is still running. Please wait!"
+msgstr "El proceso aún está en curso. ¡Por favor, espere!"
+
+msgid "The process may have stopped running."
+msgstr "Es posible que el proceso haya dejado de ejecutarse."
+
+msgid "The process will be started. Please wait!"
+msgstr "Iniciando proceso. ¡Por favor, espere!"
+
+msgid "The request could not be sent. Check your connection."
+msgstr "La solicitud no pudo ser enviada. Compruebe su conexión."
+
+msgid "The server could not be reached."
+msgstr "No se ha podido acceder al servidor."
+
+msgid "The server didn't respond."
+msgstr "El servidor no respondió."
+
+msgid ""
+"The server may still be processing them, but you will probably not get a "
+"result."
+msgstr ""
+"Es posible que el servidor aún los esté procesando, pero probablemente no "
+"obtendrá ningún resultado."
+
+msgid "The title is required"
+msgstr "El título es obligatorio"
+
+msgid ""
+"The user %user% has no email, so the invitation email could not be sent."
+msgstr ""
+"El/La usuario/a %user% no tiene correo electrónico, por lo que no se pudo "
+"enviar el email de invitación."
+
+msgid ""
+"The users %user% have no email, so the invitation emails could not be sent."
+msgstr ""
+"Los/as usuarios/as %user% no tienen correo electrónico, por lo que los "
+"correos de invitación no pudieron ser enviados."
+
+msgid "There are not enough options."
+msgstr "No hay opciones suficientes."
+
+msgid "There is an error in your vote."
+msgstr "Hay un error en su voto."
+
+msgid "There is an error with this amendment. Please edit it manually."
+msgstr "Hay un error en esta enmienda. Por favor, edítelo manualmente."
+
+msgid "There is an unknown voting problem."
+msgstr "Hay un problema de votación desconocido."
+
+msgid "There is an unspecified error in this line, which prevents the import."
+msgstr "Hay un error inesperado en esta línea que impide la importación."
+
+msgid ""
+"There seems to be a problem connecting to our services. Check your "
+"connection or try again later."
+msgstr ""
+"Parece haber un problema para conectarse a nuestros servicios. Compruebe su "
+"conexión o inténtelo de nuevo"
+
+msgid "There should be at least 2 options."
+msgstr "Debería haber al menos 2 opciones."
+
+msgid "Thereof point of orders"
+msgstr "De ahí el punto de órdenes"
+
+msgid "These accounts will be deleted:"
+msgstr "Estas cuentas serán eliminadas:"
+
+msgid "These participants will be removed:"
+msgstr "Estos/as participantes serán eliminados/as:"
+
+msgid "These settings are only applied locally on this browser."
+msgstr "Esta configuración solo se aplica localmente en este navegador."
+
+msgid "This account has relations to meetings or committees"
+msgstr "Esta cuenta tiene relación con reuniones o comités"
+
+msgid ""
+"This account is not linked as candidate, submitter or speaker in any meeting"
+" and is not manager of any committee"
+msgstr ""
+"Esta cuenta no está vinculada como candidato, presentador u orador en "
+"ninguna reunión y no es gestor de ninguna comisión"
+
+msgid "This action will remove you from one or more groups."
+msgstr "Esta acción te eliminará de uno o más grupos."
+
+msgid "This action will remove you from one or more meetings."
+msgstr "Esta acción te eliminará de una o más reuniones."
+
+msgid "This amendment has change recommendations."
+msgstr "Esta enmienda contiene recomendaciones de cambio."
+
+msgid "This ballot contains deleted users."
+msgstr "Esta papeleta contiene usuarios/as eliminados/as."
+
+msgid "This change collides with another one."
+msgstr "Este cambio choca con otro."
+
+msgid "This committee already exists"
+msgstr "Este comité ya existe"
+
+msgid "This committee has no managers!"
+msgstr "¡Este comité no tiene gerentes!"
+
+msgid "This field is required."
+msgstr "Este campo es obligatorio."
+
+msgid "This file will also be deleted from all meetings."
+msgstr "Este archivo será eliminado también de todas las reuniones."
+
+msgid "This is not a number."
+msgstr "Esto no es un número."
+
+msgid ""
+"This may diminish your ability to do things in this meeting and you may not "
+"be able to revert it by youself. Are you sure you want to do this?"
+msgstr ""
+"Esto puede disminuir su capacidad para realizar acciones en esta reunión y "
+"es posible que no pueda revertirlo por sí mismo. ¿Está seguro de que desea "
+"hacerlo?"
+
+msgid "This meeting"
+msgstr "Esta reunión"
+
+msgid "This meeting is archived"
+msgstr "Esta reunión está archivada"
+
+msgid "This meeting is public"
+msgstr "Esta reunión es pública"
+
+msgid "This paragraph does not exist in the main motion anymore:"
+msgstr "Este párrafo ya no existe en la moción principal:"
+
+msgid "This participant will only be removed from this meeting"
+msgstr "Este/a participante solo será eliminado/a de esta reunión"
+
+msgid "This prefix already exists"
+msgstr "Este prefijo ya existe"
+
+msgid "This prefix already exists."
+msgstr "Este prefijo ya existe."
+
+msgid "This prefix will be set if you run the automatic agenda numbering."
+msgstr ""
+"Este prefijo se establecerá si se ejecuta la numeración automática de la "
+"agenda."
+
+msgid ""
+"This projector is currently internal. Selecting such projectors as reference"
+" projectors will automatically set them to visible. Do you really want to do"
+" this?"
+msgstr ""
+"Este proyector es actualmente interno. Al seleccionar dichos proyectores "
+"como proyectores de referencia, se establecerán automáticamente como "
+"visibles. ¿Realmente desea hacerlo?"
+
+msgid ""
+"This will add or remove the following groups for all selected participants:"
+msgstr ""
+"Esto añadirá o eliminará los siguientes grupos para todos/as los/as "
+"participantes seleccionados/as:"
+
+msgid ""
+"This will add or remove the following structure levels for all selected "
+"participants:"
+msgstr ""
+"Esto añadirá o eliminará los siguientes niveles de estructura para todos/as "
+"los/as participantes seleccionados/as:"
+
+msgid ""
+"This will add or remove the following submitters for all selected motions:"
+msgstr ""
+"Esto añadirá o eliminará los siguientes solicitantes para todas las mociones"
+" seleccionadas:"
+
+msgid ""
+"This will add or remove the following tags for all selected agenda items:"
+msgstr ""
+"Esto añadirá o eliminará las siguientes etiquetas para todos los puntos de "
+"la agenda seleccionados:"
+
+msgid "This will add or remove the following tags for all selected motions:"
+msgstr ""
+"Esto añadirá o eliminará las siguientes etiquetas para todas las mociones "
+"seleccionadas:"
+
+msgid "This will add or remove the selected accounts to following meetings:"
+msgstr ""
+"Esto añadirá o eliminará las cuentas seleccionadas a las siguientes "
+"reuniones:"
+
+msgid ""
+"This will add or remove the selected accounts to the selected home "
+"committee:"
+msgstr ""
+"Esto añadirá o eliminará las cuentas seleccionadas al comité local "
+"seleccionado:"
+
+msgid "This will move all selected motions as childs to:"
+msgstr "Esto moverá todas las mociones seleccionadas como hijos a:"
+
+msgid ""
+"This will move all selected motions under or after the following motion in "
+"the call list:"
+msgstr ""
+"Esto moverá todas las mociones seleccionadas debajo o después de la "
+"siguiente moción en la lista de llamadas:"
+
+msgid "This will reset all made changes and sort the call list."
+msgstr ""
+"Esto restablecerá todos los cambios realizados y ordenará la lista de "
+"llamadas."
+
+msgid "This will set the favorite status for all selected motions:"
+msgstr ""
+"Esto establecerá el estado de favorito para todas las mociones "
+"seleccionadas:"
+
+msgid "This will set the following category for all selected motions:"
+msgstr ""
+"Esto establecerá la siguiente categoría para todas las mociones "
+"seleccionadas:"
+
+msgid "This will set the following motion block for all selected motions:"
+msgstr ""
+"Esto establecerá el siguiente bloque de moción para todas las mociones "
+"seleccionadas:"
+
+msgid "This will set the following recommendation for all selected motions:"
+msgstr ""
+"Esto establecerá la siguiente recomendación para todas las mociones "
+"seleccionadas:"
+
+msgid "This will set the following state for all selected motions:"
+msgstr ""
+"Esto establecerá el siguiente estado para todas las mociones seleccionadas:"
+
+msgid "This will set the workflow for all selected motions:"
+msgstr ""
+"Esto establecerá el flujo de trabajo para todos los movimientos "
+"seleccionados:"
+
+msgid "Thoroughly check datastore (unsafe)"
+msgstr "Comprobar a fondo el almacén de datos (inseguro)"
+
+msgid "Threefold repetition! It's a draw!"
+msgstr "¡Triple repetición! ¡Empate!"
+
+msgid "Tile view"
+msgstr "Vista de azulejos"
+
+msgid "Time"
+msgstr "Tiempo"
+
+msgid "Time and traffic light"
+msgstr "Tiempo y semáforo"
+
+msgid "Timer"
+msgstr "Temporizador"
+
+msgid "Timers"
+msgstr "Temporizadores"
+
+msgid "Timestamp"
+msgstr "Marca de tiempo"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "Title for PDF document (all elections)"
+msgstr "Título de documento PDF (todas las elecciones)"
+
+msgid "Title for PDF documents of motions"
+msgstr "Título de documento PDF de las mociones"
+
+msgid "Title for access data and welcome PDF"
+msgstr "Título para PDF de datos de acceso y de bienvenida"
+
+msgid "To"
+msgstr "a"
+
+msgid "To start your search press Enter or the search icon"
+msgstr "Para empezar la búsqueda pulse Enter o el icono de búsqueda"
+
+msgid "Toggle to list of speakers"
+msgstr "Cambiar a la lista de ponentes"
+
+msgid "Toggle to parent item"
+msgstr "Cambiar a elemento principal"
+
+msgid "Too many votes on one option."
+msgstr "Demasiados votos en una opción."
+
+msgid "Topic"
+msgstr "Tema"
+
+msgid "Topics"
+msgstr "Temas"
+
+msgid "Topics created"
+msgstr "Temas creados"
+
+msgid "Topics skipped"
+msgstr "Temas omitidos"
+
+msgid "Topics updated"
+msgstr "Temas actualizados"
+
+msgid "Topics with warnings (will be skipped)"
+msgstr "Temas con advertencias (Serán omitidos)"
+
+msgid "Total accounts"
+msgstr "Cuentas totales"
+
+msgid "Total committees"
+msgstr "Comités totales"
+
+msgid "Total participants"
+msgstr "Participantes totales"
+
+msgid "Total time"
+msgstr "Tiempo total"
+
+msgid "Total topics"
+msgstr "Temas totales"
+
+msgid "Total votes cast"
+msgstr "Total de votos emitidos"
+
+msgid "Touch the book icon to enter text"
+msgstr "Toca el icono del libro para introducir el texto"
+
+msgid "Translation"
+msgstr "Traducción"
+
+msgid "Troubleshooting"
+msgstr "Solución de problemas"
+
+msgid "Try reconnect"
+msgstr "Intenta reconectar"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Underline"
+msgstr "Subrayar"
+
+msgid "Undo"
+msgstr "Deshacer"
+
+msgid "Undone"
+msgstr "Deshecho"
+
+msgid "Unique speakers"
+msgstr "Oradores únicos"
+
+msgid "Unknown user"
+msgstr "Usuario/a desconocido/a"
+
+msgid "Unpublish"
+msgstr "Cancelar publicación"
+
+msgid "Unsaved changes will not be applied."
+msgstr "Los cambios no guardados no se aplicarán."
+
+msgid "Unsupport"
+msgstr "Desapoye"
+
+msgid "Upload"
+msgstr "Subida"
+
+msgid "Upload to"
+msgstr "Subir a"
+
+msgid ""
+"Use JSON key:value structure (key = OpenSlides attribute name, value = IdP "
+"attribute name)."
+msgstr ""
+"Utiliza la estructura JSON clave:valor (clave = nombre del atributo "
+"OpenSlides, valor = nombre del atributo IdP)."
+
+msgid "Use color"
+msgstr "Usar color"
+
+msgid "Use the following custom number"
+msgstr "Utilice el siguiente número personalizado"
+
+msgid "Used for WLAN QRCode projection."
+msgstr "Se utiliza para la proyección de códigos QR WLAN."
+
+msgid "Used for invitation emails and QRCode in PDF of access data."
+msgstr ""
+"Se utiliza para los correos electrónicos de invitación y el QRCode en el PDF"
+" de los datos de acceso."
+
+msgid "User"
+msgstr "Usuario/a"
+
+msgid "User not found."
+msgstr "Usuario/a no encontrado/a."
+
+msgid "Username"
+msgstr "Nombre de usuario"
+
+msgid "Username may not contain spaces"
+msgstr "El nombre de usuario no puede contener espacios"
+
+msgid "Username or password is incorrect."
+msgstr "El nombre de usuario o la contraseña son incorrectos."
+
+msgid "Uses leading zeros to sort motions correctly by identifier."
+msgstr ""
+"Utiliza ceros a la izquierda para ordenar correctamente las mociones por "
+"identificador."
+
+msgid ""
+"Using OpenSlides over HTTP 1.1 or lower is not supported. Make sure you can "
+"use HTTP 2 to continue."
+msgstr ""
+"No se admite el uso de OpenSlides con HTTP 1.1 o versiones anteriores. "
+"Asegúrate de que puedes utilizar HTTP 2 para continuar."
+
+msgid "Using OpenSlides over HTTP is not supported. Enable HTTPS to continue."
+msgstr ""
+"El uso de OpenSlides a través de HTTP no es compatible. Habilite HTTPS para "
+"continuar."
+
+msgid "Valid votes"
+msgstr "Votos válidos"
+
+msgid "Value must be positive."
+msgstr "El valor debe ser positivo."
+
+msgid "View"
+msgstr "Vista"
+
+msgid "Virtual applause"
+msgstr "Aplauso virtual"
+
+msgid "Visibility"
+msgstr "Visibilidad"
+
+msgid "Visibility on agenda"
+msgstr "Visibilidad en la agenda"
+
+msgid "Vote"
+msgstr "Votar"
+
+msgid "Vote Weight"
+msgstr "Ponderación de voto"
+
+msgid "Vote delegation"
+msgstr "Delegación de voto"
+
+msgid "Vote submitted"
+msgstr "Voto emitido"
+
+msgid "Vote weight"
+msgstr "Peso del voto"
+
+msgid "Voted"
+msgstr "Votado"
+
+msgid "Votes"
+msgstr "Votos"
+
+msgid "Voting"
+msgstr "Votación"
+
+msgid "Voting anonymized"
+msgstr "Votación anónima"
+
+msgid "Voting colors"
+msgstr "Colores de voto"
+
+msgid "Voting created"
+msgstr "Votación creada"
+
+msgid "Voting deleted"
+msgstr "Votación eliminada"
+
+msgid "Voting duration"
+msgstr "Duración de la votación"
+
+msgid ""
+"Voting ends after short (some seconds/minutes) or long (some days/weeks) "
+"time period."
+msgstr ""
+"Las votaciones terminan después de un período corto (algunos "
+"segundos/minutos) o largo (algunos días/semanas)."
+
+msgid "Voting in progress"
+msgstr "Votación en curso"
+
+msgid "Voting is currently in progress."
+msgstr "La votación está en curso."
+
+msgid "Voting method"
+msgstr "Método de votación"
+
+msgid "Voting opened"
+msgstr "La votación se abrió"
+
+msgid "Voting published"
+msgstr "Votación publicada"
+
+msgid "Voting reset"
+msgstr "Reinicio de la votación"
+
+msgid "Voting result"
+msgstr "Resultado de la votación"
+
+msgid "Voting right delegated to (proxy)"
+msgstr "Derecho de voto delegado a (proxy)"
+
+msgid "Voting right for"
+msgstr "Derecho de voto para"
+
+msgid "Voting right received from (principals)"
+msgstr "Derecho de voto recibido de (mandantes)"
+
+msgid "Voting rights"
+msgstr "Derechos de voto"
+
+msgid "Voting started"
+msgstr "La votación ha comenzado"
+
+msgid "Voting stopped"
+msgstr "La votación se ha detenido"
+
+msgid "Voting stopped/published"
+msgstr "Votación detenida / publicada"
+
+msgid "Voting successful."
+msgstr "Votaciones exitosas."
+
+msgid "Voting type"
+msgstr "Tipo de votación"
+
+msgid "Votings"
+msgstr "Votaciones"
+
+msgid "WLAN encryption"
+msgstr "Codificación de WLAN"
+
+msgid "WLAN name (SSID)"
+msgstr "Nombre (SSID) de WLAN"
+
+msgid "WLAN password"
+msgstr "Contraseña de WLAN"
+
+msgid "Wait"
+msgstr "Espere"
+
+msgid "Wait for response ..."
+msgstr "Espere la respuesta ..."
+
+msgid "Waiting for response ..."
+msgstr "Esperando respuesta ..."
+
+msgid "Warn color"
+msgstr "Color de avisos"
+
+msgid ""
+"Warning: Amendments exist for this motion. Are you sure you want to delete "
+"this motion regardless?"
+msgstr ""
+"Advertencia: Existen enmiendas para esta moción. ¿Está seguro de que desea "
+"eliminar esta moción de todos modos?"
+
+msgid ""
+"Warning: Amendments or change recommendations exist for this motion. Editing"
+" this text will likely impact them negatively. Particularily, amendments "
+"might become unusable if the paragraph they affect is deleted, or change "
+"recommendations might lose their reference line completely."
+msgstr ""
+"Advertencia: Existen enmiendas o recomendaciones de cambio para esta moción."
+" Editar este texto probablemente las afectará negativamente. En particular, "
+"las enmiendas podrían quedar inutilizadas si se elimina el párrafo al que "
+"afectan, o las recomendaciones de cambio podrían perder por completo su "
+"línea de referencia."
+
+msgid ""
+"Warning: At least one of the selected motions has amendments, these will be "
+"deleted as well. Do you want to delete anyway?"
+msgstr ""
+"Advertencia: Al menos una de las mociones seleccionadas tiene enmiendas, que"
+" también se eliminarán. ¿Desea continuar con la eliminación?"
+
+msgid ""
+"Warning: Data loss is possible because accounts are in the same meeting."
+msgstr ""
+"Advertencia: Es posible que se pierdan datos porque las cuentas están en la "
+"misma reunión."
+
+msgid "Warning: This projector will be set to visible"
+msgstr "Advertencia: Este proyector se configurará como visible"
+
+msgid "Was forwarded to this meeting"
+msgstr "Fue remitido a esta reunión"
+
+msgid "Web interface header logo"
+msgstr "Logo de la cabecera de la interfaz web"
+
+msgid "Welcome to OpenSlides"
+msgstr "Bienvenido a OpenSlides"
+
+msgid "What is new?"
+msgstr "¿Qué hay de nuevo?"
+
+msgid ""
+"When hosted by Intevation GmbH, secret, legally compliant voting is ensured "
+"by organizational measures (see legal opinion)."
+msgstr ""
+"Cuando el alojamiento corre a cargo de Intevation GmbH, se garantiza la "
+"confidencialidad y la legalidad de la votación mediante medidas "
+"organizativas (véase el dictamen jurídico)."
+
+msgid ""
+"When self-hosted, OpenSlides cannot guarantee that the requirements for "
+"legally compliant, secret voting are met. Responsibility for this lies with "
+"the server operator."
+msgstr ""
+"Cuando se aloja de forma autónoma, OpenSlides no puede garantizar que se "
+"cumplan los requisitos para una votación secreta que cumpla con la ley. La "
+"responsabilidad de ello recae en el operador del servidor."
+
+msgid "Which version?"
+msgstr "¿Qué versión?"
+
+msgid "Which visualization?"
+msgstr "¿Qué visualización?"
+
+msgid "Wifi"
+msgstr "Wifi"
+
+msgid "Wifi access data"
+msgstr "Datos de acceso wifi"
+
+msgid "Wifi name"
+msgstr "Nombre de la red wifi"
+
+msgid ""
+"Will be displayed as label before selected recommendation. Use an empty "
+"value to disable the recommendation system."
+msgstr ""
+"Se mostrará como etiqueta antes de la recomendación seleccionada. Utilice un"
+" valor vacío para desactivar el sistema de recomendación."
+
+msgid "Withdraw point of order"
+msgstr "Retirar la cuestión de orden"
+
+msgid "Without identifier"
+msgstr "Sin identificador"
+
+msgid "Workflow"
+msgstr "Flujo de trabajo"
+
+msgid "Workflow of new amendments"
+msgstr "Flujo de trabajo de las nuevas enmiendas"
+
+msgid "Workflow of new motions"
+msgstr "Flujo de trabajo para mociones nuevas"
+
+msgid "Workflows"
+msgstr "Flujos de trabajo"
+
+msgid "Yes"
+msgstr "Sí"
+
+msgid "Yes per candidate"
+msgstr "Sí por candidato"
+
+msgid "Yes per option"
+msgstr "Si por opción"
+
+msgid "Yes, delete"
+msgstr "Si, eliminar"
+
+msgid "Yes, inclusive meetings"
+msgstr "Sí, reuniones inclusivas"
+
+msgid "Yes/No"
+msgstr "Sí/No"
+
+msgid "Yes/No per candidate"
+msgstr "Sí/No por candidato"
+
+msgid "Yes/No/Abstain"
+msgstr "Sí/No/Abstenerse"
+
+msgid "Yes/No/Abstain per candidate"
+msgstr "Sí/No/Abstenerse por candidato"
+
+msgid "Yes/No/Abstain per list"
+msgstr "Sí/No/Abstención según la lista"
+
+msgid ""
+"You are moving a file from a public folder into an not published folder. The"
+" file will not be accessible in meetings afterwards."
+msgstr ""
+"Está moviendo un archivo de una carpeta pública a una carpeta no publicada. "
+"El archivo no estará accesible en las reuniones posteriores."
+
+msgid ""
+"You are moving an unpublished file to a public folder. The file will be "
+"accessible in ALL meetings afterwards."
+msgstr ""
+"Estás moviendo un archivo no publicado a una carpeta pública. El archivo "
+"estará disponible en TODAS las reuniones posteriores."
+
+msgid "You are not allowed to see all entitled users."
+msgstr "No se le permite ver a todos los/as usuarios/as con derecho."
+
+msgid "You are not allowed to see the livestream"
+msgstr "No está permitido ver la transmisión en vivo"
+
+msgid "You are not supposed to be here..."
+msgstr "No se supone que estés aquí..."
+
+msgid "You are using an incompatible client version."
+msgstr "Está usando una versión incompatible del cliente."
+
+msgid "You can change this option only in the forwarding section."
+msgstr "Esta opción sólo se puede cambiar en la sección de reenvío."
+
+msgid "You can not vote because this is an analog voting."
+msgstr "No se puede votar porque se trata de una votación analógica."
+
+msgid "You can not vote right now because the voting has not yet started."
+msgstr "No puedes votar ahora mismo porque la votación aún no ha comenzado."
+
+msgid "You can only anonymize named polls."
+msgstr "Solo puede hacer anónimas las encuestas nominales."
+
+msgid ""
+"You cannot change the recommendation of motions in different workflows!"
+msgstr ""
+"¡No se puede cambiar la recomendación de las mociones en diferentes flujos "
+"de trabajo!"
+
+msgid "You cannot delete the last workflow of a meeting."
+msgstr "No se puede eliminar el último flujo de trabajo de una reunión."
+
+msgid ""
+"You cannot delete the workflow as long as it is selected as default workflow"
+" for new amendments in the settings. Please set another workflow as default "
+"in the settings and try to delete the workflow again."
+msgstr ""
+"No puede eliminar el flujo de trabajo mientras esté seleccionado como flujo "
+"de trabajo predeterminado para nuevas enmiendas en la configuración. "
+"Establezca otro flujo de trabajo como predeterminado en la configuración e "
+"intente eliminar el flujo de trabajo de nuevo."
+
+msgid ""
+"You cannot delete the workflow as long as it is selected as default workflow"
+" for new motions in the settings. Please set another workflow as default in "
+"the settings and try to delete the workflow again."
+msgstr ""
+"No puede eliminar el flujo de trabajo mientras esté seleccionado como flujo "
+"de trabajo predeterminado para nuevas mociones en la configuración. "
+"Establezca otro flujo de trabajo como predeterminado en la configuración e "
+"intente eliminar el flujo de trabajo nuevamente."
+
+msgid "You cannot delete yourself."
+msgstr "No puede eliminarse a sí mismo."
+
+msgid ""
+"You cannot enter this meeting because you are not assigned to any group."
+msgstr ""
+"No puedes entrar en esta reunión porque no estás asignado a ningún grupo."
+
+msgid "You cannot vote since your vote right is delegated."
+msgstr "No puede votar ya que su derecho de voto está delegado."
+
+msgid "You do not have the permission to vote."
+msgstr "No tiene permiso para votar."
+
+msgid "You have already voted."
+msgstr "Ya has votado."
+
+msgid "You have to be logged in to be able to vote."
+msgstr "Tiene que estar conectado para poder votar."
+
+msgid "You have to be present to add yourself."
+msgstr "Usted debe estar presente para añadirse."
+
+msgid "You have to be present to vote."
+msgstr "Tiene que estar presente para votar."
+
+msgid "You have to enter at least one character"
+msgstr "Tienes que introducir al menos un carácter"
+
+msgid "You have to enter six hexadecimal digits"
+msgstr "Tienes que introducir seis dígitos hexadecimales"
+
+msgid "You have to fill this field."
+msgstr "Tiene que rellenar este campo."
+
+msgid "You override the personally set password!"
+msgstr "¡Está reemplazando la contraseña personal!"
+
+msgid "You reached the maximum amount of votes. Deselect one option first."
+msgstr ""
+"Has alcanzado el número máximo de votos. Deselecciona primero una opción."
+
+msgid "You reached the maximum amount of votes. Deselect somebody first."
+msgstr "Has alcanzado el máximo de votos. Deselecciona a alguien primero."
+
+msgid ""
+"You will be logged out when you change your password. You must then log in "
+"with the new password."
+msgstr ""
+"Se cerrará su sesión cuando cambie su contraseña. A continuación, deberá "
+"iniciar sesión con la nueva contraseña."
+
+msgid "You won!"
+msgstr "¡Has ganado!"
+
+msgid "Your browser"
+msgstr "Su navegador"
+
+msgid "Your browser is not supported by OpenSlides!"
+msgstr "¡Su navegador no es compatible con OpenSlides!"
+
+msgid "Your decision cannot be changed afterwards."
+msgstr "Su decisión no puede ser modificada posteriormente."
+
+msgid "Your device has no microphone"
+msgstr "Su dispositivo no tiene micrófono"
+
+msgid "Your input does not match the following structure: \"hh:mm\""
+msgstr "Su entrada no coincide con la siguiente estructura: \"hh:mm\""
+
+msgid "Your opponent couldn't stand it anymore... You are the winner!"
+msgstr "Tu oponente no pudo aguantar más... ¡Eres el ganador!"
+
+msgid "Your opponent has won!"
+msgstr "¡Tu oponente ha ganado!"
+
+msgid "Your password has been reset successfully!"
+msgstr "¡Tu contraseña se ha restablecido correctamente!"
+
+msgid "Your votes"
+msgstr "Sus votos"
+
+msgid "Your voting right was delegated to another person."
+msgstr "Su derecho de voto fue delegado a otra persona."
+
+msgid "Zoom in"
+msgstr "Acercar"
+
+msgid "Zoom out"
+msgstr "Alejar"
+
+msgid "[Begin speech] starts the countdown, [End speech] stops the countdown."
+msgstr ""
+"[Iniciar discurso] comienza la cuenta regresiva, [Terminar discurso] detiene"
+" la cuenta regresiva."
+
+msgid "[Place for your welcome and help text.]"
+msgstr "[Espacio para su texto de bienvenida y de ayuda.]"
+
+msgid "absent"
+msgstr "ausente"
+
+msgid "account-example"
+msgstr "account-example"
+
+msgid "active"
+msgstr "activo"
+
+msgid "add group(s)"
+msgstr "añadir grupo(s)"
+
+msgid "already exists"
+msgstr "Ya existe"
+
+msgid "amendment"
+msgstr "modificacion"
+
+msgid "amendments"
+msgstr "modificaciones"
+
+msgid "analog"
+msgstr "analógico"
+
+msgid "and"
+msgstr "y"
+
+msgid "anonymized"
+msgstr "anonimizado"
+
+msgid "are required"
+msgstr "son necesarios"
+
+msgid "ballot-paper"
+msgstr "papeleta"
+
+msgid "by"
+msgstr "de"
+
+msgid "challenged you to a chess match!"
+msgstr "¡Te ha retado a una partida de ajedrez!"
+
+msgid "change recommendation"
+msgstr "Recomendación de modificación"
+
+msgid "change recommendation(s) refer to a nonexistent line number."
+msgstr ""
+"La(s) recomendacion(es) de cambio hace(n) referencia a un número de línea "
+"inexistente."
+
+msgid "change recommendations"
+msgstr "cambiar recomendaciones"
+
+msgid "committee-example"
+msgstr "committee-example"
+
+msgid "connecting ..."
+msgstr "conectando ..."
+
+msgid "connections"
+msgstr "conexiones"
+
+msgid "contribution"
+msgstr "contribución"
+
+msgid "could not be created"
+msgstr "no se pudo crear"
+
+msgid "created"
+msgstr "creado"
+
+msgid "custom"
+msgstr "personalizado"
+
+msgid "dateless"
+msgstr "sin fecha"
+
+msgid "delete"
+msgstr "eliminar"
+
+msgid "deleted"
+msgstr "eliminado"
+
+msgid "disabled"
+msgstr "desactivado"
+
+msgid "disconnected"
+msgstr "desconectado"
+
+msgid "diverse"
+msgstr "diverso"
+
+msgid "e.g. for online meetings"
+msgstr "por ejemplo, para las reuniones en línea"
+
+msgid "emails"
+msgstr "correos electrónicos"
+
+msgid "ended"
+msgstr "terminado"
+
+msgid "example"
+msgstr "ejemplo"
+
+msgid "external"
+msgstr "externo"
+
+msgid "female"
+msgstr "mujer"
+
+msgid "finished (unpublished)"
+msgstr "terminado (no publicado)"
+
+msgid "from delegated votes"
+msgstr "de los votos delegados"
+
+msgid "fullscreen"
+msgstr "pantalla completa"
+
+msgid "future"
+msgstr "próximas"
+
+msgid "green"
+msgstr "verde"
+
+msgid "grey"
+msgstr "gris"
+
+msgid "has been imported"
+msgstr "se ha importado"
+
+msgid "has saved his work on this motion."
+msgstr "ha guardado su trabajo en esta moción."
+
+msgid "have been created"
+msgstr "se han creado"
+
+msgid "hidden"
+msgstr "ocultado"
+
+msgid "inactive"
+msgstr "inactivo"
+
+msgid "incl. subcommittees"
+msgstr "incluidos los subcomités"
+
+msgid "inline"
+msgstr "en línea"
+
+msgid "internal"
+msgstr "interno"
+
+msgid "is assigned to the following committees, meetings and groups"
+msgstr "está asignado a los siguientes comités, reuniones y grupos"
+
+msgid "is not assigned to any committees or meetings yet"
+msgstr "aún no está asignado a ninguna comisión o reunión"
+
+msgid "is now"
+msgstr "ahora está"
+
+msgid "is required"
+msgstr "es necesario"
+
+msgid "items"
+msgstr "Asuntos"
+
+msgid "items selected"
+msgstr "Asuntos seleccionados"
+
+msgid "last updated"
+msgstr "última actualización"
+
+msgid "lightblue"
+msgstr "azul claro"
+
+msgid "locked out"
+msgstr "bloqueado"
+
+msgid "logged-in users"
+msgstr "usuarios/as conectados"
+
+msgid "long running"
+msgstr "largo recorrido"
+
+msgid "majority"
+msgstr "mayoría"
+
+msgid "male"
+msgstr "hombre"
+
+msgid "mark amendments as original"
+msgstr "marcar las modificaciones como originales"
+
+msgid "max. 32 characters allowed"
+msgstr "max. 32 caracteres permitidos"
+
+msgid "modified"
+msgstr "modificado"
+
+msgid "motions"
+msgstr "mociones"
+
+msgid "move ..."
+msgstr "mover ..."
+
+msgid "natural person"
+msgstr "persona física"
+
+msgid "no natural person"
+msgstr "ninguna persona física"
+
+msgid "nominal"
+msgstr "nominal"
+
+msgid "nominal (anonymized)"
+msgstr "Nominal (anónimo)"
+
+msgid "non-binary"
+msgstr "no binario"
+
+msgid "non-nominal"
+msgstr "no nominal"
+
+msgid "none"
+msgstr "ninguno"
+
+msgid "not external"
+msgstr "no externo"
+
+msgid "not specified"
+msgstr "sin especificar"
+
+msgid "of"
+msgstr "de"
+
+msgid "of which"
+msgstr "de los cuales"
+
+msgid "of which %num% not permissable"
+msgstr "de los cuales %num% no es permisible"
+
+msgid "open votes"
+msgstr "votos abiertos"
+
+msgid "or"
+msgstr "o"
+
+msgid "outside"
+msgstr "fuera"
+
+msgid "partially forwarded"
+msgstr "reenviado parcialmente"
+
+msgid "participants"
+msgstr "participantes"
+
+msgid "participants-example"
+msgstr "participants-example"
+
+msgid "present"
+msgstr "presente"
+
+msgid "public"
+msgstr "público"
+
+msgid "published"
+msgstr "publicado"
+
+msgid "red"
+msgstr "rojo"
+
+msgid "remove"
+msgstr "eliminar"
+
+msgid "remove group(s)"
+msgstr "eliminar grupo(s)"
+
+msgid "removed user"
+msgstr "usuario/a eliminado"
+
+msgid "represented by"
+msgstr "representado por"
+
+msgid "represented by old account of"
+msgstr "representado por una antigua cuenta de"
+
+msgid "reset"
+msgstr "restablecer"
+
+msgid "selected"
+msgstr "seleccionado"
+
+msgid "short running"
+msgstr "corto recorrido"
+
+msgid "single-line"
+msgstr "una sola línea"
+
+msgid "started"
+msgstr "empezado"
+
+msgid "stopped"
+msgstr "detenido"
+
+msgid "successfully forwarded"
+msgstr "remitido con éxito"
+
+msgid "supporters"
+msgstr "seguidores"
+
+msgid "to"
+msgstr "a"
+
+msgid "today"
+msgstr "hoy"
+
+msgid "two-line"
+msgstr "dos líneas"
+
+msgid "undocumented"
+msgstr "indocumentado"
+
+msgid "updated"
+msgstr "actualizado"
+
+msgid "version"
+msgstr "versión"
+
+msgid "votes per candidate"
+msgstr "votos por candidato"
+
+msgid "votes per option"
+msgstr "votos por opción"
+
+msgid "was"
+msgstr "fue"
+
+msgid "were"
+msgstr "fueron"
+
+msgid "will be created"
+msgstr "se creará"
+
+msgid "will be imported"
+msgstr "se importará"
+
+msgid "will be updated"
+msgstr "será actualizado"
+
+msgid "with"
+msgstr "con"
+
+msgid "without structure level"
+msgstr "sin nivel de estructura"
+
+msgid "yellow"
+msgstr "amarillo"
+
+msgid "{{amount}} interposed questions will be cleared"
+msgstr "Se resolverán {{amount}} preguntas planteadas."
+
+msgid "{{amount}} of them will be saved with 'unknown' speaker"
+msgstr "{{amount}} de ellos se guardarán como orador \"desconocido\"."
+
+msgid "{{amount}} will be saved"
+msgstr "{{amount}} serán guardados"
+
+msgid "Acceptance"
+msgstr "Acceptancia"
+
+msgid "Adjournment"
+msgstr "Posposición"
+
+msgid "Admin"
+msgstr "Administrador/a"
+
+msgid "Complex Workflow"
+msgstr "Flujo de trabajo complejo"
+
+#, python-brace-format
+msgid ""
+"Dear {name},\n"
+"\n"
+"this is your personal OpenSlides login:\n"
+"\n"
+"{url}\n"
+"Username: {username}\n"
+"Password: {password}\n"
+"\n"
+"\n"
+"This email was generated automatically."
+msgstr ""
+"Querido/a {name}, \n"
+"\n"
+"este es su login personal de OpenSlides\\:\n"
+"\n"
+" {url} \n"
+"Nombre de usuario\\: {username} \n"
+"Contraseña\\: {password} \n"
+"\n"
+"Este correo electrónico se ha generado automáticamente."
+
+msgid "Default projector"
+msgstr "Proyector predeterminado"
+
+msgid "Delegates"
+msgstr "Delegados"
+
+msgid "No concernment"
+msgstr "Ninguna preocupación"
+
+msgid "No decision"
+msgstr "Sin decisión"
+
+msgid "Presentation and assembly system"
+msgstr "Sistema de plenaria y presentación"
+
+msgid "Referral to"
+msgstr "Remisión a"
+
+msgid "Rejection"
+msgstr "Rechazo"
+
+msgid "Reset your OpenSlides password"
+msgstr "Restablece tu contraseña de OpenSlides"
+
+msgid "Simple Workflow"
+msgstr "Flujo de trabajo sencillo"
+
+msgid "Space for your welcome text."
+msgstr "Espacio para su texto de bienvenida."
+
+msgid "Speaking time"
+msgstr "Tiempo de palabra"
+
+msgid "Staff"
+msgstr "Personal"
+
+#, python-brace-format
+msgid ""
+"You are receiving this email because you have requested a new password for your OpenSlides account.\n"
+"\n"
+"Please open the following link and choose a new password:\n"
+"{url}/login/forget-password-confirm?user_id={user_id}&token={token}\n"
+"\n"
+"The link will be valid for 10 minutes."
+msgstr ""
+"Recibe este correo electrónico porque ha solicitado una nueva contraseña para su cuenta de OpenSlides.\n"
+"\n"
+"Abra el siguiente enlace y elija una nueva contraseña:\n"
+"{url}/login/forget-password-confirm?user_id={user_id}&token={token}\n"
+"\n"
+"El enlace será válido durante 10 minutos."
+
+msgid "accepted"
+msgstr "aceptado"
+
+msgid "adjourned"
+msgstr "pospuesto"
+
+msgid "in progress"
+msgstr "en curso"
+
+msgid "name"
+msgstr "nombre"
+
+msgid "not concerned"
+msgstr "no afectado"
+
+msgid "not decided"
+msgstr "no decidido"
+
+msgid "not permitted"
+msgstr "no permitido"
+
+msgid "permitted"
+msgstr "permitido"
+
+msgid "referred to"
+msgstr "remitido a"
+
+msgid "rejected"
+msgstr "rechazado"
+
+msgid "submitted"
+msgstr "presentado"
+
+msgid "withdrawn"
+msgstr "retirado"
